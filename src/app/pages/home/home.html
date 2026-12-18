@@ -33,12 +33,14 @@
                         </ul>
                     </div>
                 </div>
-                <span class="stamp" aria-hidden="true">
-                    <svg viewBox="0 0 100 100" class="stamp-text">
-                        <defs><path id="stamp-circle" d="M50 50 m-38 0 a38 38 0 1 1 76 0 a38 38 0 1 1 -76 0"/></defs>
-                        <text><textPath href="#stamp-circle" textLength="236" lengthAdjust="spacing">SKI · TREKKING · OUTDOOR · SKI · TREKKING · OUTDOOR ·</textPath></text>
+                <!-- Omini che si alternano: gli sport di Catalina, ognuno col suo colore -->
+                <span class="stamp" aria-hidden="true" [style.--sport]="currentSport().color">
+                    <svg viewBox="0 0 100 100" class="stamp-ring">
+                        <circle cx="50" cy="50" r="44"/>
                     </svg>
-                    <i class="pi pi-sun"></i>
+                    <span class="stamp-figure">
+                        <app-sport-figures [activity]="currentSport().activity"></app-sport-figures>
+                    </span>
                 </span>
             </div>
 

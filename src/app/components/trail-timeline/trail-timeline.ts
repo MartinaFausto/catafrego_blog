@@ -3,6 +3,7 @@ import { NgClass } from '@angular/common';
 import { TranslatePipe } from '@ngx-translate/core';
 import { Reveal } from '../../shared/motion/reveal';
 import { MONTHS } from '../../shared/const-translation';
+import { SportActivity, SportFigures } from '../sport-figures/sport-figures';
 
 export interface TrailItem {
   status: string;
@@ -28,7 +29,7 @@ export function byDateAscending(items: TrailItem[]): TrailItem[] {
 }
 
 /** Cosa fa l'omino sul sentiero. */
-export type TrailActivity = 'ski' | 'hike' | 'climb' | 'roller' | 'bike' | 'hockey' | 'aid' | 'grad' | 'study' | 'run';
+export type TrailActivity = SportActivity;
 
 /** Quanto si allarga la serpentina a destra e a sinistra (px). */
 const SWING_DESKTOP = 18;
@@ -51,7 +52,7 @@ let nextId = 0;
  */
 @Component({
   selector: 'app-trail-timeline',
-  imports: [NgClass, TranslatePipe, Reveal],
+  imports: [NgClass, TranslatePipe, Reveal, SportFigures],
   templateUrl: './trail-timeline.html',
   styleUrl: './trail-timeline.scss',
 })
@@ -282,7 +283,7 @@ export class TrailTimeline implements OnInit, OnDestroy {
     const activity = current?.dataset['activity'];
     if (activity && current !== undefined && activity + current.dataset['color'] !== this.shown) {
       this.shown = activity + current.dataset['color'];
-      walker.dataset['activity'] = activity;
+      walker.querySelector('app-sport-figures')?.setAttribute('data-activity', activity);
       walker.style.setProperty('--sport', current.dataset['color'] ?? 'var(--color-primary)');
     }
   }

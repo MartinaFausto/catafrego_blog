@@ -1,10 +1,11 @@
-import { Component, computed, signal } from '@angular/core';
+import { Component, DestroyRef, computed, inject, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { TranslatePipe } from '@ngx-translate/core';
 import { Hero } from '../../components/hero/hero';
 import { Counters } from '../../components/counters/counters';
 import { Reveal } from '../../shared/motion/reveal';
 import { Parallax } from '../../shared/motion/parallax';
+import { SportActivity, SportFigures } from '../../components/sport-figures/sport-figures';
 
 type Season = 'winter' | 'summer';
 
@@ -19,13 +20,32 @@ interface Service {
 
 @Component({
   selector: 'app-home',
-  imports: [Hero, Counters, TranslatePipe, RouterLink, Reveal, Parallax],
+  imports: [Hero, Counters, TranslatePipe, RouterLink, Reveal, Parallax, SportFigures],
   templateUrl: './home.html',
   styleUrl: './home.scss'
 })
 export class Home {
 
   badges = ['ISIA Card', 'TD2', 'WFR', 'CAG 1'];
+
+  /** Sport che si alternano nel tondo sopra la foto, con i colori dei segnavia. */
+  private sports: { activity: SportActivity; color: string }[] = [
+    { activity: 'ski', color: 'var(--color-accent)' },
+    { activity: 'hike', color: 'var(--color-primary)' },
+    { activity: 'climb', color: 'var(--color-secondary)' },
+    { activity: 'bike', color: 'var(--color-secondary)' },
+    { activity: 'run', color: 'var(--color-accent)' },
+    { activity: 'roller', color: 'var(--color-secondary)' }
+  ];
+  private sportIndex = signal(0);
+  currentSport = computed(() => this.sports[this.sportIndex()]);
+
+  constructor() {
+    if (typeof window !== 'undefined' && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const timer = setInterval(() => this.sportIndex.update(i => (i + 1) % this.sports.length), 2600);
+      inject(DestroyRef).onDestroy(() => clearInterval(timer));
+    }
+  }
 
   /** Ogni lingua scritta nella sua lingua. */
   spokenLanguages = [
