@@ -2,7 +2,7 @@ import { Component } from '@angular/core';
 import { LANGUAGE_CODES } from '../../utils/translate-utility';
 import { TranslatePipe } from '@ngx-translate/core';
 import { COURSE, EDUCATION, LANGUAGE_LEVEL, LOCATION, MONTHS } from '../../shared/const-translation';
-import { TrailTimeline, TrailItem } from '../../components/trail-timeline/trail-timeline';
+import { TrailTimeline, TrailItem, byDateAscending } from '../../components/trail-timeline/trail-timeline';
 import { Ridge } from '../../shared/motion/ridge';
 import { PageHero } from '../../components/page-hero/page-hero';
 import { Reveal } from '../../shared/motion/reveal';
@@ -29,7 +29,8 @@ interface Language {
 })
 export class Skills {
 
-  education: TrailItem[] = [
+  /** Formazione, dalla più vecchia alla più recente. */
+  education: TrailItem[] = byDateAscending([
     {
         status: EDUCATION.TD2,
         startMonth: MONTHS.OCT,
@@ -102,9 +103,10 @@ export class Skills {
         ],
         details: []
     }
-  ];
+  ]);
 
-  cursos: TrailItem[] = [
+  /** Qualifiche e certificazioni, dalla più vecchia alla più recente. */
+  cursos: TrailItem[] = byDateAscending([
     {
         status: COURSE.WFR,
         startMonth: MONTHS.NOV,
@@ -201,7 +203,7 @@ export class Skills {
         ],
         details: []
     }
-  ];
+  ]);
 
   technicalSkills: Skill[] = [
     {
@@ -253,7 +255,7 @@ export class Skills {
     },
     {
       label: 'IT',
-      level: 'B2',
+      level: 'C1',
       flag: LANGUAGE_CODES.IT
     },
     {

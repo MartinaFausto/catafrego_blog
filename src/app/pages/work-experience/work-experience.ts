@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { TrailTimeline, TrailItem } from '../../components/trail-timeline/trail-timeline';
+import { TrailTimeline, TrailItem, byDateAscending } from '../../components/trail-timeline/trail-timeline';
 import { PageHero } from '../../components/page-hero/page-hero';
 import { TranslatePipe } from '@ngx-translate/core';
 import { Reveal } from '../../shared/motion/reveal';
@@ -15,7 +15,8 @@ import { COLOR } from '../../shared/const-styles';
 })
 export class WorkExperience {
 
-  events: TrailItem[] = [
+  /** Esperienze internazionali, dalla più vecchia alla più recente. */
+  events: TrailItem[] = byDateAscending([
         {
             status: WORK.GUIDE,
             startMonth: MONTHS.JUL,
@@ -222,7 +223,7 @@ export class WorkExperience {
             details: [WORK_DETAILS.Y3_Y15, WORK_DETAILS.U10_U12],
             seasons: 8
         }
-  ];
+  ]);
 
   /** Numeri di riepilogo calcolati dalle esperienze. */
   stats = [

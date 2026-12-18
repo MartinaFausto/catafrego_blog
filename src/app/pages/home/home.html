@@ -9,8 +9,10 @@
             <!-- Scheda profilo -->
             <div class="relative" appReveal="left">
                 <div class="profile-card">
-                    <img src="assets/imgs/perfil.webp" alt="Catalina Fregonese"
-                         class="w-24 h-24 rounded-full object-cover object-[50%_60%] ring-4 ring-white shadow-xl">
+                    <span class="block w-40 h-52 rounded-[1.75rem] overflow-hidden ring-4 ring-white shadow-xl">
+                        <img src="assets/imgs/catalina-ritratto.webp" alt="Catalina Fregonese"
+                             class="w-full h-full object-cover object-[50%_20%]">
+                    </span>
                     <p class="mt-5 font-display text-3xl font-semibold text-accent!">Catalina Fregonese</p>
                     <p class="mt-1 text-accent/70!">{{ 'DEFINITION' | translate }}</p>
 
@@ -127,7 +129,7 @@
 <!-- Il mio metodo -->
 <section class="topo-bg py-24 md:py-32">
     <div class="max-w-6xl mx-auto px-5 sm:px-8">
-        <div class="text-center max-w-2xl mx-auto" appReveal="up">
+        <div class="text-left md:text-center max-w-2xl md:mx-auto" appReveal="up">
             <span class="eyebrow">{{ 'WHY.EYEBROW' | translate }}</span>
             <h2 class="section-title mt-4">{{ 'WHY.TITLE' | translate }}</h2>
         </div>

@@ -26,9 +26,8 @@
   position: absolute;
   top: 0;
   bottom: 0;
-  left: 1.25rem;
-  width: 3px;
-  transform: translateX(-50%);
+  left: 1.75rem;
+  width: 0;
 }
 
 @media (min-width: 768px) {
@@ -37,34 +36,335 @@
   }
 }
 
-.trail-dash {
-  background-image: linear-gradient(to bottom, var(--t-dash) 55%, transparent 55%);
-  background-size: 3px 14px;
+.trail-path {
+  position: absolute;
+  top: 0;
+  left: 0;
+  overflow: visible;
 }
 
-.trail-fill {
-  background: linear-gradient(to bottom, #F2B48F, var(--color-secondary));
-  transform: scaleY(var(--p));
-  border-radius: 3px;
-  box-shadow: 0 0 18px rgba(242, 180, 143, 0.55);
+:host ::ng-deep .trail-dash-path {
+  fill: none;
+  stroke: var(--t-dash);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-dasharray: 7 7;
+}
+
+:host ::ng-deep .trail-fill-path path {
+  fill: none;
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+:host ::ng-deep .trail-fill-path {
+  filter: drop-shadow(0 0 6px rgba(242, 180, 143, 0.45));
+}
+
+/* L'omino ha una sua traccia sopra le tappe, così non finisce dietro ai segnavia */
+.trail-walker-track {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 1.75rem;
+  width: 0;
+  z-index: 4;
+  pointer-events: none;
+}
+
+@media (min-width: 768px) {
+  .trail-walker-track {
+    left: 50%;
+  }
 }
 
 .trail-walker {
+  --sport: var(--color-primary);
   position: absolute;
-  left: 50%;
-  top: calc(var(--p) * 100%);
-  transform: translate(-50%, -50%);
-  z-index: 3;
-  width: 2.2rem;
-  height: 2.2rem;
+  left: 0;
+  top: 0;
+  /* Posizione impostata dal codice, fotogramma per fotogramma */
+  transform: translate3d(-50%, -50%, 0);
+  will-change: transform;
+  width: 2.6rem;
+  height: 2.6rem;
   border-radius: 999px;
-  background: #F2B48F;
-  color: #0f1c2b;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 0.8rem;
-  box-shadow: 0 0 0 6px rgba(242, 180, 143, 0.22);
+  background: var(--sport);
+  color: #ffffff;
+  box-shadow:
+    0 0 0 6px color-mix(in srgb, var(--sport) 22%, transparent),
+    0 10px 24px -10px rgba(15, 28, 43, 0.6);
+  transition: background-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+@media (min-width: 768px) {
+  .trail-walker {
+    width: 3rem;
+    height: 3rem;
+  }
+}
+
+/* ---------- Omini ---------- */
+
+.fig {
+  position: absolute;
+  inset: 0.3rem;
+  width: calc(100% - 0.6rem);
+  height: calc(100% - 0.6rem);
+  overflow: visible;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0;
+  transform: scale(0.6);
+  transition: opacity 0.35s ease, transform 0.45s cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+
+.fig .fill {
+  fill: currentColor;
+  stroke: none;
+}
+
+.fig g,
+.fig path,
+.fig circle {
+  transform-box: view-box;
+}
+
+.trail-walker[data-activity='ski'] .fig-ski,
+.trail-walker[data-activity='hike'] .fig-hike,
+.trail-walker[data-activity='climb'] .fig-climb,
+.trail-walker[data-activity='roller'] .fig-roller,
+.trail-walker[data-activity='bike'] .fig-bike,
+.trail-walker[data-activity='hockey'] .fig-hockey,
+.trail-walker[data-activity='aid'] .fig-aid,
+.trail-walker[data-activity='grad'] .fig-grad,
+.trail-walker[data-activity='study'] .fig-study,
+.trail-walker[data-activity='run'] .fig-run {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Sciatore: curve morbide e neve sollevata */
+.ski-body {
+  transform-origin: 16px 26px;
+  animation: ski-carve 1.4s ease-in-out infinite alternate;
+}
+
+.spray {
+  animation: ski-spray 1.4s ease-out infinite;
+}
+
+.spray-2 { animation-delay: 0.25s; }
+.spray-3 { animation-delay: 0.5s; }
+
+@keyframes ski-carve {
+  from { transform: translateX(-1.5px) rotate(-5deg); }
+  to   { transform: translateX(1.5px) rotate(4deg); }
+}
+
+@keyframes ski-spray {
+  0%   { opacity: 0; transform: translate(0, 0); }
+  30%  { opacity: 0.9; }
+  100% { opacity: 0; transform: translate(-3px, -3px); }
+}
+
+/* Escursionista: passo e leggero dondolio */
+.hike-body {
+  animation: hike-bob 0.45s ease-in-out infinite alternate;
+}
+
+.leg {
+  transform-origin: 14.5px 17px;
+}
+
+.leg-a { animation: hike-step 0.9s ease-in-out infinite alternate; }
+.leg-b { animation: hike-step 0.9s ease-in-out infinite alternate-reverse; }
+
+@keyframes hike-bob {
+  from { transform: translateY(0); }
+  to   { transform: translateY(-0.8px); }
+}
+
+@keyframes hike-step {
+  from { transform: rotate(-16deg); }
+  to   { transform: rotate(16deg); }
+}
+
+/* Arrampicatore: braccia alternate e corpo che sale */
+.wall {
+  stroke-width: 1.6;
+  stroke-dasharray: 2 2.5;
+  opacity: 0.55;
+}
+
+.climb-body {
+  animation: climb-up 0.8s ease-in-out infinite alternate;
+}
+
+.arm {
+  transform-origin: 18px 13.5px;
+}
+
+.arm-a { animation: climb-reach 0.8s ease-in-out infinite alternate; }
+.arm-b { animation: climb-reach 0.8s ease-in-out infinite alternate-reverse; }
+
+@keyframes climb-up {
+  from { transform: translateY(1px); }
+  to   { transform: translateY(-1px); }
+}
+
+@keyframes climb-reach {
+  from { transform: rotate(-10deg); }
+  to   { transform: rotate(12deg); }
+}
+
+/* Pattinatrice: spinta della gamba e rotelle */
+.roller-body {
+  transform-origin: 15px 27px;
+  animation: roller-glide 0.9s ease-in-out infinite alternate;
+}
+
+.push {
+  transform-origin: 13.5px 16px;
+  animation: roller-push 0.9s ease-in-out infinite alternate;
+}
+
+.wheel {
+  animation: wheel-blink 0.3s linear infinite alternate;
+}
+
+@keyframes roller-glide {
+  from { transform: translateX(-1px) rotate(-3deg); }
+  to   { transform: translateX(1px) rotate(2deg); }
+}
+
+@keyframes roller-push {
+  from { transform: rotate(14deg); }
+  to   { transform: rotate(-8deg); }
+}
+
+@keyframes wheel-blink {
+  from { opacity: 1; }
+  to   { opacity: 0.55; }
+}
+
+/* Ciclista: ruote e pedivella girano, corpo che spinge */
+.spokes-back { transform-origin: 8px 23px; animation: spin 0.6s linear infinite; }
+.spokes-front { transform-origin: 24px 23px; animation: spin 0.6s linear infinite; }
+.crank { transform-origin: 14px 23px; animation: spin 1s linear infinite; }
+
+.bike-body {
+  animation: hike-bob 0.5s ease-in-out infinite alternate;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Hockey: carica il tiro e la pallina parte */
+.stick {
+  transform-origin: 15px 11px;
+  animation: hockey-swing 1.2s cubic-bezier(0.5, 0, 0.3, 1) infinite;
+}
+
+.puck {
+  animation: hockey-puck 1.2s ease-out infinite;
+}
+
+@keyframes hockey-swing {
+  0%   { transform: rotate(0deg); }
+  45%  { transform: rotate(28deg); }
+  60%  { transform: rotate(-8deg); }
+  100% { transform: rotate(0deg); }
+}
+
+@keyframes hockey-puck {
+  0%, 55% { transform: translateX(0); opacity: 1; }
+  90%     { transform: translateX(5px); opacity: 0; }
+  100%    { transform: translateX(0); opacity: 0; }
+}
+
+/* Ambulanza: sospensioni, sirena e velocità */
+.aid-body {
+  animation: hike-bob 0.25s ease-in-out infinite alternate;
+}
+
+.siren {
+  animation: siren 0.5s steps(1) infinite;
+}
+
+.speed {
+  animation: speed-line 0.6s linear infinite;
+}
+
+.speed-2 { animation-delay: 0.3s; }
+
+@keyframes siren {
+  0%   { opacity: 1; }
+  50%  { opacity: 0.25; }
+}
+
+@keyframes speed-line {
+  0%   { transform: translateX(3px); opacity: 0; }
+  40%  { opacity: 1; }
+  100% { transform: translateX(-3px); opacity: 0; }
+}
+
+/* Laureata: braccio che lancia e tocco che vola girando */
+.grad-arm {
+  transform-origin: 14px 18px;
+  animation: grad-throw 1.6s ease-in-out infinite;
+}
+
+.cap {
+  transform-origin: 23px 5.5px;
+  animation: grad-cap 1.6s ease-in-out infinite;
+}
+
+@keyframes grad-throw {
+  0%, 100% { transform: rotate(18deg); }
+  30%      { transform: rotate(-6deg); }
+}
+
+@keyframes grad-cap {
+  0%, 100% { transform: translate(-3px, 6px) rotate(0deg); }
+  30%      { transform: translate(-1px, 1px) rotate(-20deg); }
+  60%      { transform: translate(0, -2px) rotate(160deg); }
+  85%      { transform: translate(-2px, 4px) rotate(340deg); }
+}
+
+/* Libro: la pagina di destra gira sulla costola */
+.page {
+  transform-origin: 16px 16px;
+  animation: page-turn 1.8s ease-in-out infinite;
+}
+
+@keyframes page-turn {
+  0%, 15%   { transform: scaleX(1); opacity: 1; }
+  50%       { transform: scaleX(0.05); }
+  85%, 100% { transform: scaleX(-1); opacity: 0.9; }
+}
+
+/* Corridore: passo veloce, gambe e braccia in opposizione */
+.run-body {
+  animation: hike-bob 0.2s ease-in-out infinite alternate;
+}
+
+.run-leg { transform-origin: 14px 15px; }
+.run-arm { transform-origin: 17.4px 10px; }
+
+.run-leg-a { animation: run-swing 0.4s ease-in-out infinite alternate; }
+.run-leg-b { animation: run-swing 0.4s ease-in-out infinite alternate-reverse; }
+.run-arm-a { animation: run-swing 0.4s ease-in-out infinite alternate-reverse; }
+.run-arm-b { animation: run-swing 0.4s ease-in-out infinite alternate; }
+
+@keyframes run-swing {
+  from { transform: rotate(-14deg); }
+  to   { transform: rotate(14deg); }
 }
 
 /* ---------- Tappe ---------- */
@@ -72,7 +372,7 @@
 .trail-marker {
   position: absolute;
   top: 1.5rem;
-  left: 1.25rem;
+  left: 1.75rem;
   transform: translate(-50%, -50%) scale(0.8);
   z-index: 2;
   width: 2.9rem;
@@ -206,7 +506,17 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .trail-marker {
+  .trail-marker,
+  .fig {
     transition: none;
+  }
+
+  .fig *,
+  .fig g {
+    animation: none !important;
+  }
+
+  .spray {
+    opacity: 0;
   }
 }
