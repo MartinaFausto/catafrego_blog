@@ -252,7 +252,6 @@
         }
     },
     "WORK_PAGE": {
-        "EYEBROW": "Berufserfahrung",
         "TITLE": "Saisons im Schnee und auf Wegen weltweit",
         "SUBTITLE": "Skischulen, Sportvereine, Sommercamps und internationale Schulen: Jede Station brachte Kompetenz, Methode und Sicherheit.",
         "LIST_EYEBROW": "Mein Weg",
@@ -265,7 +264,6 @@
         "STAT_SEASONS": "Saisons"
     },
     "SKILLS_PAGE": {
-        "EYEBROW": "Kurse und Qualifikationen",
         "TITLE": "Ständige Weiterbildung für deine Sicherheit",
         "SUBTITLE": "Zertifikate in Ski, Wandern, Schnee- und Lawinenkunde sowie Erster Hilfe am Berg.",
         "CORE": "Kernkompetenzen",
@@ -275,7 +273,6 @@
         "CERT_TEXT": "Jeder Kurs ist ein weiterer Schritt für die Sicherheit der Menschen, die ich begleite."
     },
     "CONTACTS_PAGE": {
-        "EYEBROW": "Kontakt",
         "IMG_ALT": "Bergpfad durch den Wald",
         "RESPONSE": "Ich beantworte jede Anfrage persönlich",
         "CTA_EMAIL": "E-Mail schreiben",

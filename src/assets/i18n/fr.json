@@ -252,7 +252,6 @@
         }
     },
     "WORK_PAGE": {
-        "EYEBROW": "Expériences professionnelles",
         "TITLE": "Des saisons sur la neige et les sentiers du monde entier",
         "SUBTITLE": "Écoles de ski, clubs sportifs, colonies et écoles internationales : chaque expérience a apporté compétences, méthode et sécurité.",
         "LIST_EYEBROW": "Mon parcours",
@@ -265,7 +264,6 @@
         "STAT_SEASONS": "Saisons"
     },
     "SKILLS_PAGE": {
-        "EYEBROW": "Formations et diplômes",
         "TITLE": "Une formation continue pour votre sécurité",
         "SUBTITLE": "Certifications en ski, randonnée, nivologie et premiers secours en montagne.",
         "CORE": "Compétences clés",
@@ -275,7 +273,6 @@
         "CERT_TEXT": "Chaque formation est un pas de plus vers la sécurité des personnes que j'accompagne."
     },
     "CONTACTS_PAGE": {
-        "EYEBROW": "Contact",
         "IMG_ALT": "Sentier de montagne en forêt",
         "RESPONSE": "Je réponds personnellement à chaque demande",
         "CTA_EMAIL": "Envoyer un email",

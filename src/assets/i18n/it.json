@@ -252,7 +252,6 @@
         }
     },
     "WORK_PAGE": {
-        "EYEBROW": "Esperienze lavorative",
         "TITLE": "Stagioni sulla neve e sui sentieri di tutto il mondo",
         "SUBTITLE": "Scuole di sci, club sportivi, campi estivi e scuole internazionali: ogni esperienza ha aggiunto competenze, metodo e sicurezza.",
         "LIST_EYEBROW": "Il mio percorso",
@@ -265,7 +264,6 @@
         "STAT_SEASONS": "Stagioni"
     },
     "SKILLS_PAGE": {
-        "EYEBROW": "Corsi e qualifiche",
         "TITLE": "Formazione continua per la tua sicurezza",
         "SUBTITLE": "Certificazioni di sci, escursionismo, nivologia e primo soccorso in ambiente montano.",
         "CORE": "Competenze chiave",
@@ -275,7 +273,6 @@
         "CERT_TEXT": "Ogni corso è un passo in più verso la sicurezza di chi accompagno."
     },
     "CONTACTS_PAGE": {
-        "EYEBROW": "Contatti",
         "IMG_ALT": "Sentiero di montagna tra i boschi",
         "RESPONSE": "Rispondo personalmente a ogni richiesta",
         "CTA_EMAIL": "Scrivi un'email",

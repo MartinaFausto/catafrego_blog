@@ -252,7 +252,6 @@
         }
     },
     "WORK_PAGE": {
-        "EYEBROW": "Work experience",
         "TITLE": "Seasons on snow and trails around the world",
         "SUBTITLE": "Ski schools, sports clubs, summer camps and international schools: every role added skills, method and safety.",
         "LIST_EYEBROW": "My journey",
@@ -265,7 +264,6 @@
         "STAT_SEASONS": "Seasons"
     },
     "SKILLS_PAGE": {
-        "EYEBROW": "Courses & qualifications",
         "TITLE": "Ongoing training for your safety",
         "SUBTITLE": "Certifications in skiing, hiking, snow science and mountain first aid.",
         "CORE": "Core skills",
@@ -275,7 +273,6 @@
         "CERT_TEXT": "Every course is one more step towards the safety of the people I lead."
     },
     "CONTACTS_PAGE": {
-        "EYEBROW": "Contact",
         "IMG_ALT": "Mountain trail through the woods",
         "RESPONSE": "I reply personally to every request",
         "CTA_EMAIL": "Send an email",

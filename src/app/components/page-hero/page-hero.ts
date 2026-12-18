@@ -10,8 +10,7 @@ import { SceneBackdrop } from '../scene-backdrop/scene-backdrop';
   templateUrl: './page-hero.html',
 })
 export class PageHero {
-  @Input({ required: true }) eyebrow!: string;
-  @Input({ required: true }) title!: string;
+  @Input({ required: true }) heading!: string;
   @Input() subtitle?: string;
   @Input() ridgeColor = '#FBFAF7';
 

@@ -7,9 +7,8 @@
     </app-scene-backdrop>
 
     <div class="relative z-10 w-full max-w-6xl mx-auto px-5 sm:px-8 pt-36 pb-36 md:pb-44">
-        <span class="rise-in eyebrow text-[#F2B48F]!">{{ eyebrow | translate }}</span>
-        <h1 class="mt-5 max-w-4xl text-white font-semibold text-[2.6rem] sm:text-6xl md:text-7xl leading-[1.02] tracking-tight">
-            @for (word of words(title | translate); track $index) {
+        <h1 class="max-w-4xl text-white font-semibold text-[2.6rem] sm:text-6xl md:text-7xl leading-[1.02] tracking-tight">
+            @for (word of words(heading | translate); track $index) {
                 <span class="word-rise"><span [style.--d]="(150 + $index * 80) + 'ms'">{{ word }}</span></span>{{ ' ' }}
             }
         </h1>

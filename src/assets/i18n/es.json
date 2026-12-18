@@ -252,7 +252,6 @@
         }
     },
     "WORK_PAGE": {
-        "EYEBROW": "Experiencia laboral",
         "TITLE": "Temporadas en la nieve y en los senderos del mundo",
         "SUBTITLE": "Escuelas de esquí, clubes deportivos, campamentos y colegios internacionales: cada experiencia sumó competencias, método y seguridad.",
         "LIST_EYEBROW": "Mi recorrido",
@@ -265,7 +264,6 @@
         "STAT_SEASONS": "Temporadas"
     },
     "SKILLS_PAGE": {
-        "EYEBROW": "Cursos y titulaciones",
         "TITLE": "Formación continua para tu seguridad",
         "SUBTITLE": "Certificaciones de esquí, senderismo, nivología y primeros auxilios en montaña.",
         "CORE": "Competencias clave",
@@ -275,7 +273,6 @@
         "CERT_TEXT": "Cada curso es un paso más hacia la seguridad de quienes acompaño."
     },
     "CONTACTS_PAGE": {
-        "EYEBROW": "Contacto",
         "IMG_ALT": "Sendero de montaña entre bosques",
         "RESPONSE": "Respondo personalmente a cada consulta",
         "CTA_EMAIL": "Enviar un email",

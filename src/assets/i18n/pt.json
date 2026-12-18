@@ -252,7 +252,6 @@
         }
     },
     "WORK_PAGE": {
-        "EYEBROW": "Experiência profissional",
         "TITLE": "Temporadas na neve e nos trilhos do mundo",
         "SUBTITLE": "Escolas de esqui, clubes desportivos, campos de férias e escolas internacionais: cada experiência trouxe competências, método e segurança.",
         "LIST_EYEBROW": "O meu percurso",
@@ -265,7 +264,6 @@
         "STAT_SEASONS": "Temporadas"
     },
     "SKILLS_PAGE": {
-        "EYEBROW": "Cursos e qualificações",
         "TITLE": "Formação contínua para a tua segurança",
         "SUBTITLE": "Certificações em esqui, caminhada, nivologia e primeiros socorros em montanha.",
         "CORE": "Competências-chave",
@@ -275,7 +273,6 @@
         "CERT_TEXT": "Cada curso é mais um passo para a segurança de quem acompanho."
     },
     "CONTACTS_PAGE": {
-        "EYEBROW": "Contactos",
         "IMG_ALT": "Trilho de montanha entre bosques",
         "RESPONSE": "Respondo pessoalmente a cada pedido",
         "CTA_EMAIL": "Enviar email",

@@ -135,7 +135,6 @@
         <div class="mt-16 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             @for (reason of reasons; track reason.key; let i = $index) {
                 <div class="why-card" appReveal="up" [revealDelay]="i * 110">
-                    <span class="why-number">0{{ i + 1 }}</span>
                     <span class="why-icon"><i class="pi {{ reason.icon }}"></i></span>
                     <h3 class="mt-6 text-xl font-semibold text-accent">{{ 'WHY.' + reason.key + '.TITLE' | translate }}</h3>
                     <p class="mt-2.5 text-[0.95rem] leading-relaxed opacity-80">{{ 'WHY.' + reason.key + '.TEXT' | translate }}</p>
