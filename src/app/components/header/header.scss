@@ -1,49 +1,36 @@
-p-toolbar {
-  background: rgba(255, 255, 255, 0.10);
-  backdrop-filter: blur(12px);
-  transition: all 0.3s ease;
+.nav-link {
+  position: relative;
+  padding: 0.55rem 0.95rem;
+  border-radius: 999px;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 0.93rem;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.nav-link:hover {
   color: white;
+  background: rgba(255, 255, 255, 0.1);
 }
 
-p-toolbar.scrolled {
-  background: rgba(15, 23, 42, 0.95);
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+.nav-link.nav-active {
   color: white;
+  background: rgba(255, 255, 255, 0.14);
 }
 
-.language-select {
-  background: transparent !important;
-  border: none !important;
-  box-shadow: none !important;
-  color: white !important;
-}
-
-.language-select .p-select-label {
-  background: transparent !important;
-  color: white !important;
-  padding: 0 !important;
-}
-
-.language-select .p-select-dropdown {
-  background: transparent !important;
-  border: none !important;
-  color: white !important;
-}
-
-.language-select .p-select-dropdown-icon {
-  color: white !important;
-}
-
-@keyframes slide-in {
+@keyframes drop {
   from {
-    transform: translateX(100%);
+    opacity: 0;
+    transform: translateY(-8px);
   }
 
   to {
-    transform: translateX(0);
+    opacity: 1;
+    transform: translateY(0);
   }
 }
 
-.animate-slide-in {
-  animation: slide-in 0.3s ease-out;
+.animate-drop {
+  animation: drop 0.25s ease-out;
 }

@@ -1,11 +1,10 @@
 import { Component, AfterViewInit, ElementRef, QueryList, ViewChild, ViewChildren } from '@angular/core';
 import { CountUp } from 'countup.js';
-import { CardModule } from 'primeng/card';
 import { TranslatePipe } from '@ngx-translate/core';
 
 @Component({
   selector: 'app-counters',
-  imports: [CardModule, TranslatePipe],
+  imports: [TranslatePipe],
   templateUrl: './counters.html',
   styleUrl: './counters.scss',
 })

@@ -55,7 +55,11 @@
         "PLACE": "Jeder Ort hinterlässt Spuren",
         "PLACE_SUBTITLE": "Die auf der Karte hervorgehobenen Länder repräsentieren die Orte, an denen ich arbeiten und wachsen durfte. Jedes dieser Länder hat dazu beigetragen, neue Fähigkeiten, eine höhere Anpassungsfähigkeit und eine internationalere Perspektive auf meinen beruflichen Weg zu entwickeln.",
         "MY_STORY": "Meine Geschichte",
-        "MY_STORY_SUBTITLE": "Meine Geschichte beginnt in Bariloche im Herzen des argentinischen Patagoniens – ein Ort, an dem Berge, Natur und Sport zum Alltag gehören. Das Aufwachsen zwischen patagonischen Seen und Gipfeln hat meinen Weg von Anfang an geprägt und eine Leidenschaft aus der Kindheit in meinen Beruf verwandelt. Im Laufe der Jahre habe ich meine Erfahrung weltweit eingebracht — von der Schweiz bis nach Japan, über Andorra, Frankreich und Italien. Heute bin ich Skilehrerin (ISIA-Marke) und Wanderführerin (TD2). Mein Ziel? Menschen zu helfen, die Berge sicher zu erleben – sei es bei den ersten Schritten auf Skiern, beim Erkunden alpiner Pfade oder einfach beim Lernen, die Natur zu respektieren und ihr zuzuhören."
+        "MY_STORY_SUBTITLE": "Meine Geschichte beginnt in Bariloche im Herzen des argentinischen Patagoniens – ein Ort, an dem Berge, Natur und Sport zum Alltag gehören. Das Aufwachsen zwischen patagonischen Seen und Gipfeln hat meinen Weg von Anfang an geprägt und eine Leidenschaft aus der Kindheit in meinen Beruf verwandelt. Im Laufe der Jahre habe ich meine Erfahrung weltweit eingebracht — von der Schweiz bis nach Japan, über Andorra, Frankreich und Italien. Heute bin ich Skilehrerin (ISIA-Marke) und Wanderführerin (TD2). Mein Ziel? Menschen zu helfen, die Berge sicher zu erleben – sei es bei den ersten Schritten auf Skiern, beim Erkunden alpiner Pfade oder einfach beim Lernen, die Natur zu respektieren und ihr zuzuhören.",
+        "INTRO_EYEBROW": "Über mich",
+        "PLACE_EYEBROW": "Internationale Erfahrung",
+        "STORY_EYEBROW": "Von Patagonien in die Alpen",
+        "QUOTE": "Die Berge lehren heißt, Respekt vor ihnen zu lehren."
     },
     "SKILL": {
         "TREK": "Führung von Tages- und Mehrtagestouren",
@@ -66,8 +70,8 @@
         "EM": "Notfallmanagement"
     },
     "CONTACTS": {
-        "TITLE": "Bereit für das nächste Abenteuer?",
-        "SUBTITLE": "Egal ob Sie eine Skilehrerin für die Wintersaison oder eine Wanderführerin für Ihre Sommertouren suchen: Lassen Sie uns über Ihr Projekt sprechen!"
+        "TITLE": "Lernen wir uns kennen",
+        "SUBTITLE": "Eine Skischule, ein Verein oder eine Outdoor-Organisation sucht jemanden für die nächste Saison? Schreib mir, ich erzähle dir gern mehr."
     },
     "LOCATION": {
         "JP": "Japan",
@@ -156,5 +160,146 @@
         "PERSONAL_TRAINER": "Qualifizierte Personal Trainerin – EQF Level 4",
         "NUCO": "Nuco Training",
         "TD1": "Wander-Technikerin – Level 1 (TD1)"
+    },
+    "SEO": {
+        "KEYWORDS": "Skilehrerin, Skiunterricht, Privatstunden Ski, Skikurs für Kinder, Skischule, Wanderführerin, Bergwanderführerin, geführte Wanderungen, Trekking, Outdoor-Pädagogik, Sommercamps, ISIA, TD2, Wilderness First Responder, Andorra, Pyrenäen, Alpen, Verbier, Patagonien",
+        "HOME": {
+            "TITLE": "Catalina Fregonese | ISIA-Skilehrerin & Bergwanderführerin",
+            "DESCRIPTION": "ISIA-Skilehrerin und Bergwanderführerin TD2: Skiunterricht, Nachwuchstraining, Wandern und Outdoor-Pädagogik. Über 14 Jahre in Alpen, Pyrenäen, Patagonien und Japan. Verfügbar für neue Saisons."
+        },
+        "WORK_EXPERIENCE": {
+            "TITLE": "Berufserfahrung | Skilehrerin & Outdoor-Guide – Catalina Fregonese",
+            "DESCRIPTION": "Über 14 Jahre als Skilehrerin, Trainerin und Outdoor-Guide in Andorra, der Schweiz, Frankreich, Japan, Portugal und Argentinien."
+        },
+        "SKILLS": {
+            "TITLE": "Qualifikationen & Ausbildung | ISIA, TD2, WFR – Catalina Fregonese",
+            "DESCRIPTION": "ISIA-Zertifizierung, Bergwanderführerin TD2, Wilderness First Responder, Lawinenkurs und Outdoor-Erste-Hilfe. Sprachen: Spanisch, Englisch, Italienisch, Portugiesisch."
+        },
+        "CONTACTS": {
+            "TITLE": "Kontakt | Zusammenarbeiten – Catalina Fregonese, Skilehrerin & Guide",
+            "DESCRIPTION": "Skischulen, Vereine und Outdoor-Organisationen: Schreib mir für die nächste Winter- oder Sommersaison. E-Mail, WhatsApp und Instagram."
+        }
+    },
+    "CTA": {
+        "CONTACT": "Kontakt",
+        "JOURNEY": "Meinen Weg entdecken",
+        "MEET": "Lernen wir uns kennen"
+    },
+    "HERO": {
+        "EYEBROW": "Von Patagonien in die Alpen",
+        "TITLE": "Die Berge sind mein Beruf,",
+        "TITLE_HIGHLIGHT": "und mein Zuhause.",
+        "SUBTITLE": "Ich bin Catalina, ISIA-Skilehrerin und Bergwanderführerin. Seit über 14 Jahren begleite ich Kinder, Jugendliche und Erwachsene im Schnee und auf Wegen auf drei Kontinenten.",
+        "IMG_ALT": "Alpenlandschaft im Gran Paradiso mit See und Lärchen",
+        "IMG_ALT_AUTUMN": "Herbstliche Lärchen, die sich in einem Bergsee spiegeln",
+        "SCENE_WINTER": "Winter",
+        "SCENE_AUTUMN": "Herbst"
+    },
+    "SERVICES": {
+        "EYEBROW": "Was ich kann",
+        "TITLE": "Zwei Saisons, eine Leidenschaft",
+        "SUBTITLE": "Im Winter im Schnee, im Sommer auf den Wegen. Wähle die Saison und entdecke, was ich in ein Team einbringe.",
+        "SKI": {
+            "TAG": "Im Schnee",
+            "TITLE": "Skiunterricht",
+            "TEXT": "Einzel- und Gruppenunterricht für Kinder und Erwachsene jedes Niveaus, mit ISIA-Methode, viel Geduld und Blick auf Sicherheit.",
+            "P1": "Kinder ab 3 Jahren und absolute Anfänger",
+            "P2": "Techniktraining für Fortgeschrittene",
+            "P3": "Ich unterrichte auf Spanisch, Englisch, Italienisch und Portugiesisch"
+        },
+        "TREK": {
+            "TAG": "Auf den Wegen",
+            "TITLE": "Führen von Wanderungen",
+            "TEXT": "Bergwanderführerin TD2: Tageswanderungen und mehrtägige Trekkings, von der Routenplanung bis zur Gruppenführung.",
+            "P1": "Routenplanung und Risikomanagement",
+            "P2": "Orientierung, Kartenlesen und Geländekunde",
+            "P3": "Internationale Gruppen von Jugendlichen und Erwachsenen"
+        },
+        "EDU": {
+            "TAG": "Auf den Wegen",
+            "TITLE": "Outdoor-Pädagogik und Sommercamps",
+            "TEXT": "Leiterin von Outdoor-Aktivitäten für internationale Schulen und Sommercamps in der Schweiz, Frankreich und Ungarn.",
+            "P1": "Gruppen von Kindern und Jugendlichen (3–18 Jahre)",
+            "P2": "Klettern, MTB, Rollski und Camping",
+            "P3": "Umwelt- und Naturpädagogik"
+        },
+        "TEAM": {
+            "TAG": "Im Schnee",
+            "TITLE": "Training und Nachwuchsgruppen",
+            "TEXT": "Ski-Alpin-Trainerin in Vereinen, erfahren in der Leitung von Kategorien von den Kleinsten bis zu Rennläufern.",
+            "P1": "Leiterin der Kategorie Pre-Pollets (4–6 Jahre) in Ordino Arcalís",
+            "P2": "Koordinatorin der Gruppen U10–U12 beim Club Andino Bariloche",
+            "P3": "Athletiktraining für Kategorien U8–U16"
+        }
+    },
+    "WHY": {
+        "EYEBROW": "Meine Arbeitsweise",
+        "TITLE": "Was ich in jedes Team einbringe",
+        "CERT": {
+            "TITLE": "Offizielle Qualifikationen",
+            "TEXT": "ISIA Card für den Skiunterricht und Bergwanderführerin TD2."
+        },
+        "SAFETY": {
+            "TITLE": "Sicherheit zuerst",
+            "TEXT": "Wilderness First Responder, Lawinenkurs für Guides und Outdoor-Erste-Hilfe."
+        },
+        "LANG": {
+            "TITLE": "Vier Sprachen",
+            "TEXT": "Spanisch als Muttersprache, fortgeschrittenes Englisch, Italienisch und Portugiesisch."
+        },
+        "WORLD": {
+            "TITLE": "Schnell angepasst",
+            "TEXT": "Saisons in sechs Ländern: Ich finde mich schnell in neuen Teams, Kulturen und Bergen ein."
+        }
+    },
+    "WORK_PAGE": {
+        "EYEBROW": "Berufserfahrung",
+        "TITLE": "Saisons im Schnee und auf Wegen weltweit",
+        "SUBTITLE": "Skischulen, Sportvereine, Sommercamps und internationale Schulen: Jede Station brachte Kompetenz, Methode und Sicherheit.",
+        "LIST_EYEBROW": "Mein Weg",
+        "LIST_TITLE": "Internationale Erfahrungen",
+        "BG_WORD": "Erfahrung",
+        "SCROLL_HINT": "Scrolle: Das Fähnchen folgt dem Pfad, Etappe für Etappe.",
+        "NEXT": "Nächste Etappe: dein Team?",
+        "STAT_ROLES": "Stationen",
+        "STAT_COUNTRIES": "Länder",
+        "STAT_SEASONS": "Saisons"
+    },
+    "SKILLS_PAGE": {
+        "EYEBROW": "Kurse und Qualifikationen",
+        "TITLE": "Ständige Weiterbildung für deine Sicherheit",
+        "SUBTITLE": "Zertifikate in Ski, Wandern, Schnee- und Lawinenkunde sowie Erster Hilfe am Berg.",
+        "CORE": "Kernkompetenzen",
+        "CERT_EYEBROW": "Zertifikate",
+        "EDU_EYEBROW": "Ausbildung",
+        "BG_WORD": "Zertifikate",
+        "CERT_TEXT": "Jeder Kurs ist ein weiterer Schritt für die Sicherheit der Menschen, die ich begleite."
+    },
+    "CONTACTS_PAGE": {
+        "EYEBROW": "Kontakt",
+        "IMG_ALT": "Bergpfad durch den Wald",
+        "RESPONSE": "Ich beantworte jede Anfrage persönlich",
+        "CTA_EMAIL": "E-Mail schreiben",
+        "CTA_WHATSAPP": "Chat öffnen",
+        "CTA_INSTAGRAM": "Abenteuer folgen"
+    },
+    "FOOTER": {
+        "ABOUT": "ISIA-Skilehrerin und Bergwanderführerin TD2. Über 14 Jahre im Schnee und auf Wegen in Alpen, Pyrenäen, Patagonien und Japan.",
+        "RIGHTS": "Alle Rechte vorbehalten",
+        "TAGLINE": "Ski · Wandern · Outdoor-Pädagogik"
+    },
+    "MARQUEE": {
+        "SKI": "Ski alpin",
+        "TREK": "Wandern",
+        "EDU": "Outdoor-Pädagogik",
+        "COACH": "Nachwuchstraining",
+        "CLIMB": "Klettern",
+        "SNOW": "Schnee- und Lawinenkunde",
+        "FIRST_AID": "Erste Hilfe",
+        "MAP": "Orientierung"
+    },
+    "SEASON": {
+        "WINTER": "Winter",
+        "SUMMER": "Sommer"
     }
 }

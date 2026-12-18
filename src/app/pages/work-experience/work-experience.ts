@@ -1,17 +1,21 @@
 import { Component } from '@angular/core';
-import { Timeline } from '../../components/timeline/timeline';
+import { TrailTimeline, TrailItem } from '../../components/trail-timeline/trail-timeline';
+import { PageHero } from '../../components/page-hero/page-hero';
+import { TranslatePipe } from '@ngx-translate/core';
+import { Reveal } from '../../shared/motion/reveal';
+import { CountUpDirective } from '../../shared/motion/count-up';
 import { WORK, WORK_DETAILS, MONTHS, LOCATION } from '../../shared/const-translation';
 import { ICONS } from '../../shared/const-icons';
 import { COLOR } from '../../shared/const-styles';
 @Component({
   selector: 'app-work-experience',
-  imports: [Timeline],
+  imports: [TrailTimeline, PageHero, TranslatePipe, Reveal, CountUpDirective],
   templateUrl: './work-experience.html',
   styleUrl: './work-experience.scss',
 })
 export class WorkExperience {
 
-  events = [
+  events: TrailItem[] = [
         {
             status: WORK.GUIDE,
             startMonth: MONTHS.JUL,
@@ -218,6 +222,13 @@ export class WorkExperience {
             details: [WORK_DETAILS.Y3_Y15, WORK_DETAILS.U10_U12],
             seasons: 8
         }
+  ];
+
+  /** Numeri di riepilogo calcolati dalle esperienze. */
+  stats = [
+    { value: this.events.length, label: 'WORK_PAGE.STAT_ROLES' },
+    { value: new Set(this.events.map(event => event.nation)).size, label: 'WORK_PAGE.STAT_COUNTRIES' },
+    { value: this.events.reduce((total, event) => total + (event.seasons ?? 1), 0), label: 'WORK_PAGE.STAT_SEASONS' }
   ];
 
 }

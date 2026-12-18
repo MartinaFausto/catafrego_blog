@@ -1,0 +1,82 @@
+<div class="trail relative" [ngClass]="'trail-' + theme" style="--p: 0">
+
+    <!-- Linea: tratteggio + traccia percorsa + bandierina -->
+    <div class="trail-line" aria-hidden="true">
+        <div class="absolute inset-0 trail-dash"></div>
+        <div class="absolute inset-0 origin-top trail-fill"></div>
+        <div class="trail-walker"><i class="pi pi-flag-fill"></i></div>
+    </div>
+
+    <ol class="relative space-y-12 md:space-y-4">
+        @for (item of items; track $index; let even = $even) {
+            <li class="trail-stop relative grid md:grid-cols-2 md:gap-24 items-center">
+
+                <!-- Segnavia -->
+                <span class="trail-marker" [ngClass]="item.color" aria-hidden="true">
+                    <img [src]="'assets/icons/' + item.icon + '.svg'" alt="" class="w-5 h-5 invert">
+                </span>
+
+                <!-- Scheda -->
+                <article class="pl-16 md:pl-0 md:row-start-1"
+                         [ngClass]="even ? 'md:col-start-1' : 'md:col-start-2'"
+                         [appReveal]="even ? 'left' : 'right'">
+                    <div class="trail-card" [ngClass]="{ 'md:ml-auto': even }">
+
+                        <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+                            <span class="trail-date">
+                                {{ 'MONTHS.' + item.startMonth | translate }} {{ item.startYear }}
+                                @if (item.endMonth) {
+                                    <span class="opacity-50">→</span>
+                                    {{ 'MONTHS.' + item.endMonth | translate }} {{ item.endYear }}
+                                }
+                            </span>
+                            @if (item.seasons) {
+                                <span class="trail-chip">{{ item.seasons }} {{ 'SEASONS' | translate }}</span>
+                            }
+                        </div>
+
+                        <h3 class="trail-title">{{ item.status | translate }}</h3>
+
+                        @if (item.nation) {
+                            <p class="trail-place">
+                                <i class="pi pi-map-marker text-xs"></i>
+                                {{ 'LOCATION.' + item.city | translate }}, {{ 'LOCATION.' + item.nation | translate }}
+                            </p>
+                        }
+
+                        @if (item.details?.length) {
+                            <ul class="mt-4 space-y-2">
+                                @for (detail of item.details; track detail) {
+                                    <li class="trail-detail">
+                                        <span class="trail-tick"></span>
+                                        {{ detail | translate }}
+                                    </li>
+                                }
+                            </ul>
+                        }
+
+                        @if (item.sites?.length) {
+                            <div class="mt-5 flex flex-wrap gap-2">
+                                @for (site of item.sites; track site.name) {
+                                    <a [href]="site.url" target="_blank" rel="noopener noreferrer" class="trail-link">
+                                        {{ site.name | translate }}
+                                        <i class="pi pi-arrow-up-right text-[0.65rem]"></i>
+                                    </a>
+                                }
+                            </div>
+                        }
+                    </div>
+                </article>
+            </li>
+        }
+    </ol>
+
+    @if (finish) {
+        <div class="relative mt-14 flex md:justify-center pl-16 md:pl-0" appReveal="scale">
+            <span class="trail-finish">
+                <i class="pi pi-compass"></i>
+                {{ finish | translate }}
+            </span>
+        </div>
+    }
+</div>

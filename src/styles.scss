@@ -5,12 +5,45 @@
     --color-primary: #4E6148;   /* Verde Bosco (Alberi) */
     --color-secondary: #B05333; /* Terracotta / Ruggine */
     --color-accent: #273C53;    /* Blu Notte / Ardesia */
+    --color-sand: #F6F2EA;      /* Sabbia / carta */
+    --color-snow: #FBFAF7;      /* Neve */
+    --color-ink: #1B2A3A;       /* Inchiostro */
+
+    --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+    --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 
 @theme {
     --color-primary: var(--color-primary);
     --color-secondary: var(--color-secondary);
     --color-accent: var(--color-accent);
+    --color-sand: var(--color-sand);
+    --color-snow: var(--color-snow);
+    --color-ink: var(--color-ink);
+    --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+    --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+html,
+body {
+    overflow-x: clip;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--color-snow);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.015em;
 }
 
 .color-primary {
@@ -56,4 +89,252 @@ h2 {
 
 p {
     color: var(--color-accent);
+}
+
+/* ---------- Elementi condivisi ---------- */
+
+/* Etichetta sopra ai titoli di sezione */
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-family: var(--font-body);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--color-secondary);
+}
+
+.eyebrow::before {
+    content: "";
+    width: 2rem;
+    height: 2px;
+    background: currentColor;
+    border-radius: 2px;
+}
+
+.section-title {
+    font-size: clamp(1.9rem, 3.4vw, 2.9rem);
+    line-height: 1.12;
+    font-weight: 600;
+    color: var(--color-accent);
+}
+
+.section-lead {
+    font-size: 1.075rem;
+    line-height: 1.75;
+    color: color-mix(in srgb, var(--color-accent) 78%, white);
+}
+
+/* Pulsanti */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    padding: 0.95rem 1.7rem;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.98rem;
+    letter-spacing: 0.01em;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn-primary {
+    background: var(--color-secondary);
+    color: white;
+    box-shadow: 0 12px 30px -10px rgba(176, 83, 51, 0.7);
+}
+
+.btn-primary:hover {
+    background: color-mix(in srgb, var(--color-secondary) 88%, black);
+    box-shadow: 0 16px 36px -10px rgba(176, 83, 51, 0.85);
+}
+
+.btn-ghost {
+    background: rgba(255, 255, 255, 0.12);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    backdrop-filter: blur(8px);
+}
+
+.btn-ghost:hover {
+    background: rgba(255, 255, 255, 0.24);
+}
+
+.btn-outline {
+    color: var(--color-accent);
+    border: 1.5px solid var(--color-accent);
+}
+
+.btn-outline:hover {
+    background: var(--color-accent);
+    color: white;
+}
+
+/* Sfondo con curve di livello (topografia) */
+.topo-bg {
+    background-color: var(--color-sand);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600' viewBox='0 0 600 600'%3E%3Cg fill='none' stroke='%234E6148' stroke-opacity='0.09' stroke-width='1.2'%3E%3Cpath d='M-50 120c90-60 170 40 260-10s150-90 240-30 120 40 200 0'/%3E%3Cpath d='M-50 160c90-55 170 45 260-5s150-85 240-25 120 45 200 5'/%3E%3Cpath d='M-50 200c90-50 170 50 260 0s150-80 240-20 120 50 200 10'/%3E%3Cpath d='M-50 330c110 40 180-50 280-10s160 70 250 20 100-30 170 0'/%3E%3Cpath d='M-50 370c110 45 180-45 280-5s160 75 250 25 100-25 170 5'/%3E%3Cpath d='M-50 410c110 50 180-40 280 0s160 80 250 30 100-20 170 10'/%3E%3Cpath d='M-50 520c80-30 160 30 250 0s170-60 260-20 90 30 190 10'/%3E%3Cpath d='M-50 560c80-25 160 35 250 5s170-55 260-15 90 35 190 15'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: 600px 600px;
+}
+
+/* Variante fredda, color neve-ghiaccio, con le stesse curve di livello */
+.topo-bg-cool {
+    background-color: #EEF3F7;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600' viewBox='0 0 600 600'%3E%3Cg fill='none' stroke='%23273C53' stroke-opacity='0.08' stroke-width='1.2'%3E%3Cpath d='M-50 120c90-60 170 40 260-10s150-90 240-30 120 40 200 0'/%3E%3Cpath d='M-50 160c90-55 170 45 260-5s150-85 240-25 120 45 200 5'/%3E%3Cpath d='M-50 200c90-50 170 50 260 0s150-80 240-20 120 50 200 10'/%3E%3Cpath d='M-50 330c110 40 180-50 280-10s160 70 250 20 100-30 170 0'/%3E%3Cpath d='M-50 370c110 45 180-45 280-5s160 75 250 25 100-25 170 5'/%3E%3Cpath d='M-50 410c110 50 180-40 280 0s160 80 250 30 100-20 170 10'/%3E%3Cpath d='M-50 520c80-30 160 30 250 0s170-60 260-20 90 30 190 10'/%3E%3Cpath d='M-50 560c80-25 160 35 250 5s170-55 260-15 90 35 190 15'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: 600px 600px;
+    background-position: 300px 180px;
+}
+
+/* Comparsa morbida all'ingresso */
+@keyframes rise-in {
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.rise-in {
+    animation: rise-in 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.delay-1 { animation-delay: 0.12s; }
+.delay-2 { animation-delay: 0.24s; }
+.delay-3 { animation-delay: 0.36s; }
+.delay-4 { animation-delay: 0.48s; }
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .rise-in {
+        animation: none;
+    }
+
+    .btn:hover {
+        transform: none;
+    }
+}
+
+/* ---------- Animazioni allo scroll ---------- */
+
+.reveal {
+    opacity: 0;
+    transition:
+        opacity 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) var(--reveal-delay, 0ms),
+        transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) var(--reveal-delay, 0ms),
+        clip-path 1.2s cubic-bezier(0.7, 0, 0.2, 1) var(--reveal-delay, 0ms);
+}
+
+.reveal-up { transform: translateY(40px); }
+.reveal-left { transform: translateX(-48px); }
+.reveal-right { transform: translateX(48px); }
+.reveal-scale { transform: scale(0.92); }
+.reveal-fade { transform: none; }
+
+.reveal.is-visible {
+    opacity: 1;
+    transform: none;
+}
+
+/* Immagine che si "apre" dal basso */
+.reveal-curtain {
+    clip-path: inset(100% 0 0 0 round 2rem);
+}
+
+.reveal-curtain.is-visible {
+    clip-path: inset(0 0 0 0 round 2rem);
+}
+
+/* Parole del titolo che salgono una alla volta */
+.word-rise {
+    display: inline-block;
+    overflow: hidden;
+    vertical-align: top;
+    /* Spazio extra per accenti, discendenti e corsivo, compensato dai margini
+       così la spaziatura del testo non cambia. */
+    padding: 0.14em 0.12em 0.2em 0.02em;
+    margin: -0.14em -0.12em -0.2em -0.02em;
+}
+
+.word-rise > span {
+    display: inline-block;
+    transform: translateY(110%);
+    animation: word-up 1s cubic-bezier(0.2, 0.75, 0.2, 1) forwards;
+    animation-delay: var(--d, 0ms);
+}
+
+@keyframes word-up {
+    to { transform: translateY(0); }
+}
+
+/* Nastro di parole che scorre */
+.marquee {
+    display: flex;
+    overflow: hidden;
+    user-select: none;
+    mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+}
+
+.marquee-track {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 3rem;
+    padding-right: 3rem;
+    animation: marquee 38s linear infinite;
+}
+
+@keyframes marquee {
+    to { transform: translateX(-100%); }
+}
+
+/* Testo con contorno */
+.text-outline {
+    color: transparent;
+    -webkit-text-stroke: 1.5px currentColor;
+}
+
+/* Grana fotografica leggera */
+.grain::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.08;
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reveal,
+    .reveal-curtain {
+        opacity: 1;
+        transform: none;
+        clip-path: none;
+        transition: none;
+    }
+
+    .word-rise > span {
+        transform: none;
+        animation: none;
+    }
+
+    .marquee-track {
+        animation: none;
+    }
 }

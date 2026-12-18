@@ -1,34 +1,13 @@
 <div
     #statsSection
-    class="grid grid-cols-2 lg:grid-cols-4 gap-6">
+    class="grid grid-cols-2 lg:grid-cols-4 rounded-3xl overflow-hidden color-accent shadow-[0_30px_60px_-30px_rgba(39,60,83,0.8)]">
 
-
-    @for (stat of stats; track stat.label) {
-
-        <p-card class="card-primary">
-
-            <div class="flex flex-col items-center py-4">
-
-                <i class="pi {{ stat.icon }} text-4xl mb-3"></i>
-
-
-                <span
-                    #counter
-                    class="text-5xl font-bold text-black">
-                    0
-                </span>
-
-
-                <span class="mt-2 text-black">
-                    {{ stat.label | translate }}
-                </span>
-
-
-            </div>
-
-        </p-card>
-
+    @for (stat of stats; track stat.label; let i = $index) {
+        <div class="stat" [class.stat-divider]="i > 0">
+            <i class="pi {{ stat.icon }} stat-icon"></i>
+            <span #counter class="stat-value">0</span>
+            <span class="stat-label">{{ stat.label | translate }}</span>
+        </div>
     }
-
 
 </div>

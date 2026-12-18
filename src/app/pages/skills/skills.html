@@ -1,245 +1,113 @@
-<section class="relative">
+<app-page-hero
+    eyebrow="SKILLS_PAGE.EYEBROW"
+    title="SKILLS_PAGE.TITLE"
+    subtitle="SKILLS_PAGE.SUBTITLE"
+    ridgeColor="#EEF3F7">
+</app-page-hero>
 
-    <!-- Copertina -->
-    <div class="h-[45vh] md:h-[55vh] overflow-hidden">
+<!-- Certificazioni -->
+<section class="relative topo-bg-cool pt-10 pb-24 md:pb-28 overflow-hidden">
 
-        <img
-            src="assets/imgs/neve.jpg"
-            alt="Copertina"
-            class="w-full h-full object-cover">
+    <span class="pointer-events-none select-none absolute top-24 left-1/2 -translate-x-1/2 font-display font-semibold
+                 text-[22vw] leading-none text-outline text-accent/[0.06] whitespace-nowrap" aria-hidden="true">
+        {{ 'SKILLS_PAGE.BG_WORD' | translate }}
+    </span>
 
+    <div class="relative max-w-6xl mx-auto px-5 sm:px-8">
+
+        <!-- Competenze chiave -->
+        <div class="text-center" appReveal="up">
+            <span class="eyebrow">{{ 'SKILLS_PAGE.CORE' | translate }}</span>
+            <ul class="mt-6 flex flex-wrap justify-center gap-2.5">
+                @for (skill of technicalSkills; track skill.label; let i = $index) {
+                    <li class="skill-chip" [style.animation-delay]="(i * 90) + 'ms'">
+                        <i [class]="skill.icon + ' text-secondary'"></i>
+                        {{ 'SKILL.' + skill.label | translate }}
+                    </li>
+                }
+            </ul>
+        </div>
+
+        <div class="text-center max-w-2xl mx-auto mt-24 mb-16" appReveal="up">
+            <span class="eyebrow">{{ 'SKILLS_PAGE.CERT_EYEBROW' | translate }}</span>
+            <h2 class="section-title mt-4">{{ 'QUALIFICATIONS' | translate }}</h2>
+            <p class="section-lead mt-5">{{ 'SKILLS_PAGE.CERT_TEXT' | translate }}</p>
+        </div>
+
+        <app-trail-timeline [items]="cursos" theme="light"></app-trail-timeline>
     </div>
-
 </section>
 
-
-
-
-<main class="max-w-5xl mx-auto px-4 sm:px-6">
-
-    <section class="py-8">
-        <div class="text-center">
-            <h2 class="text-3xl font-bold">
-                {{ 'ACADEMIC' | translate }}
-            </h2>
-        </div>
-    </section>
-
-    <section class="py-8">
-        <app-timeline
-            [items]="education"
-        ></app-timeline>
-    </section>
-
-</main>
-
-<main class="max-w-5xl mx-auto px-4 sm:px-6">
-
-    <section class="py-8">
-        <div class="text-center">
-            <h2 class="text-3xl font-bold">
-                {{ 'QUALIFICATIONS' | translate }}
-            </h2>
-        </div>
-    </section>
-
-    <section class="py-8">
-        <app-timeline
-            [items]="cursos"
-        ></app-timeline>
-    </section>
-
-</main>
-
-
- 
-<!--
-<div class="flex flex-col md:flex-row justify-center gap-6">
-    
-    <div class="flex flex-col gap-6 w-full md:w-1/3">
-
-        <p-card
-            header="Skills"
-            class="w-full">
-
-            <div class="flex flex-wrap gap-2">
-                @for (skill of technicalSkills; track skill.label) {
-                    <p-tag [severity]="skill.severity">
-                        <i [class]="skill.icon"></i>
-                        <span>{{ 'SKILL.' + skill.label | translate }}</span>
-                    </p-tag>
-                }
-            </div>
-
-        </p-card>
-
-
-        <p-divider></p-divider>
-
-
-        <p-card
-            header="My approach"
-            class="w-full">
-
-            <p>
-                Credo nell'importanza dell'educazione outdoor,
-                della sicurezza in ambiente naturale e della
-                condivisione delle conoscenze attraverso esperienze pratiche.
-            </p>
-
-        </p-card>
-
-    </div>
-
-
-    <p-card
-        class="max-w-sm w-full min-h-[350px]"
-        header="Outdoor Education">
-
-        <ng-template #header>
-            <img
-                src="assets/imgs/maps.jpeg"
-                alt="Bambini che imparano cartografia"
-                class="w-full h-100 object-cover rounded-t-lg">
-        </ng-template>
-
-    </p-card>
-
+<!-- Creste: dal ghiaccio alla sabbia -->
+<div class="topo-bg-cool -mb-px">
+    <app-ridge class="h-[80px] md:h-[130px] [&_svg]:h-full" color="#F6F2EA"></app-ridge>
 </div>
 
--->
-
-
-<main class="max-w-5xl mx-auto px-4 sm:px-6">
-    
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch py-8">
-
-        <p-card class="border border-secondary h-full">
-
-            <ng-template #title>
-                <div class="bg-secondary text-white -mx-4 -mt-4 mb-4 px-4 py-3 flex items-center gap-2 rounded-t-lg font-semibold">
-                    <i class="pi pi-language"></i>
-                    <span>
-                        {{ 'LANGUAGES' | translate }}
-                    </span>
-                </div>
-            </ng-template>
-
-            <ng-template #content>
-                <div class="flex flex-col gap-4">
-
-                    @for (language of languages; track language.label) {
-
-                        <div class="w-full text-sm">
-                            <div class="flex items-center justify-between gap-8">
-                                <span class="text-color font-medium">
-                                    {{ 'LANGUAGE.' + language.label | translate }}
-                                </span>
-
-                                <span class="text-color">
-                                    {{ 'LANGUAGE_LEVEL.' + language.level | translate }}
-                                </span>
-                            </div>
-                        </div>
-
-                    }
-
-                </div>
-            </ng-template>
-
-        </p-card>
-
-        <p-card class="border border-secondary h-full">
-
-            <ng-template #title>
-                <div class="bg-secondary text-white -mx-4 -mt-4 mb-4 px-4 py-3 flex items-center gap-2 rounded-t-lg font-semibold">
-                    <i class="pi pi-car"></i>
-                    <span>
-                        {{ 'MOBILITY' | translate }}
-                    </span>
-                </div>
-            </ng-template>
-
-            <ng-template #content>
-                <div class="flex flex-col gap-4">
-
-                    <div class="w-full text-sm">
-                        <div class="flex items-center justify-between gap-8">
-
-                            <span class="text-color font-medium">
-                                {{ 'DRIVING_LICENCE.TITLE' | translate }}
-                            </span>
-
-                            <span class="text-color">
-                                {{ 'DRIVING_LICENCE.LICENCE' | translate }}
-                            </span>
-
-                        </div>
-                    </div>
-
-                </div>
-            </ng-template>
-
-        </p-card>
-
-        <p-card class="border border-secondary h-full">
-
-            <ng-template #title>
-                <div class="bg-secondary text-white -mx-4 -mt-4 mb-4 px-4 py-3 flex items-center gap-2 rounded-t-lg font-semibold">
-                    <i class="pi pi-globe"></i>
-                    <span>
-                        {{ 'DOCUMENTS' | translate }}
-                    </span>
-                </div>
-            </ng-template>
-
-            <ng-template #content>
-                <div class="flex flex-col gap-4">
-
-                    <div class="w-full text-sm">
-                        <div class="flex items-center justify-between gap-8">
-
-                            <span class="text-color font-medium">
-                                {{ 'CITIZENSHIP.TITLE' | translate }}
-                            </span>
-
-                            <span class="text-color">
-                                {{ 'CITIZENSHIP.DATA' | translate }}
-                            </span>
-
-                        </div>
-                    </div>
-
-
-                    <div class="w-full text-sm">
-                        <div class="flex items-center justify-between gap-8">
-
-                            <span class="text-color font-medium">
-                                {{ 'RESIDENCE.TITLE' | translate }}
-                            </span>
-
-                            <span class="text-color">
-                                {{ 'RESIDENCE.DATA' | translate }}
-                            </span>
-
-                        </div>
-                    </div>
-
-                </div>
-            </ng-template>
-
-        </p-card>
-
+<!-- Formazione -->
+<section class="topo-bg pt-12 pb-20 md:pb-24">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-16" appReveal="up">
+            <span class="eyebrow">{{ 'SKILLS_PAGE.EDU_EYEBROW' | translate }}</span>
+            <h2 class="section-title mt-4">{{ 'ACADEMIC' | translate }}</h2>
+        </div>
+        <app-trail-timeline [items]="education" theme="light"></app-trail-timeline>
     </div>
+</section>
 
-</main>
+<!-- Info pratiche -->
+<section class="topo-bg pb-24 md:pb-28">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
 
-<!--
-<main class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
 
-    <section class="flex justify-center py-8">
-        <app-cv-downloader></app-cv-downloader>
-    </section>
-    
-</main>
--->
+            <div class="info-card" appReveal="up">
+                <div class="info-head">
+                    <span class="info-icon"><i class="pi pi-language"></i></span>
+                    <h3>{{ 'LANGUAGES' | translate }}</h3>
+                </div>
+                <ul class="flex flex-col gap-4">
+                    @for (language of languages; track language.label) {
+                        <li>
+                            <div class="flex items-center justify-between gap-4 text-sm">
+                                <span class="font-semibold text-accent">{{ 'LANGUAGE.' + language.label | translate }}</span>
+                                <span class="text-accent/70">{{ 'LANGUAGE_LEVEL.' + language.level | translate }}</span>
+                            </div>
+                            <div class="mt-2 h-1.5 rounded-full bg-black/5 overflow-hidden">
+                                <div class="lang-bar h-full rounded-full color-primary" [style.width.%]="levelPercent[language.level]"></div>
+                            </div>
+                        </li>
+                    }
+                </ul>
+            </div>
+
+            <div class="info-card" appReveal="up">
+                <div class="info-head">
+                    <span class="info-icon"><i class="pi pi-car"></i></span>
+                    <h3>{{ 'MOBILITY' | translate }}</h3>
+                </div>
+                <dl class="text-sm">
+                    <dt class="font-semibold text-accent">{{ 'DRIVING_LICENCE.TITLE' | translate }}</dt>
+                    <dd class="text-accent/75 mt-1">{{ 'DRIVING_LICENCE.LICENCE' | translate }}</dd>
+                </dl>
+            </div>
+
+            <div class="info-card" appReveal="up">
+                <div class="info-head">
+                    <span class="info-icon"><i class="pi pi-globe"></i></span>
+                    <h3>{{ 'DOCUMENTS' | translate }}</h3>
+                </div>
+                <dl class="text-sm flex flex-col gap-4">
+                    <div>
+                        <dt class="font-semibold text-accent">{{ 'CITIZENSHIP.TITLE' | translate }}</dt>
+                        <dd class="text-accent/75 mt-1">{{ 'CITIZENSHIP.DATA' | translate }}</dd>
+                    </div>
+                    <div>
+                        <dt class="font-semibold text-accent">{{ 'RESIDENCE.TITLE' | translate }}</dt>
+                        <dd class="text-accent/75 mt-1">{{ 'RESIDENCE.DATA' | translate }}</dd>
+                    </div>
+                </dl>
+            </div>
+
+        </div>
+    </div>
+</section>

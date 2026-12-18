@@ -26,7 +26,7 @@
         "PT": "Portoghese",
         "FR": "Francese"
     },
-    "LANGUAGE_LEVEL":{
+    "LANGUAGE_LEVEL": {
         "A1": "Principiante",
         "A2": "Elementare",
         "B1": "Intermedio",
@@ -55,7 +55,11 @@
         "PLACE": "Ogni luogo lascia un segno",
         "PLACE_SUBTITLE": "I Paesi evidenziati sulla mappa rappresentano i luoghi in cui ho avuto l'opportunità di lavorare e crescere. Ognuno di essi ha contribuito a sviluppare nuove competenze, una maggiore capacità di adattamento e una visione più internazionale del mio percorso professionale.",
         "MY_STORY": "La mia storia",
-        "MY_STORY_SUBTITLE": "La mia storia nasce a Bariloche, nel cuore della Patagonia argentina, un luogo dove la montagna, la natura e lo sport fanno parte della vita quotidiana. Crescere tra i laghi e le vette patagoniche ha segnato fin da subito la mia strada, trasformando una passione d'infanzia nella mia professione. Nel corso degli anni ho portato la mia esperienza in giro per il mondo — dalla Svizzera al Giappone, passando per Andorra, la Francia e l'Italia. Oggi sono Istruttrice di Sci (ISIA Card) e Guida di Media Montagna (TD2). Il mio obiettivo? Aiutare le persone a vivere la montagna in sicurezza, che sia muovendo i primi passi sugli sci, esplorando sentieri alpini o semplicemente imparando a rispettare e ascoltare la natura."
+        "MY_STORY_SUBTITLE": "La mia storia nasce a Bariloche, nel cuore della Patagonia argentina, un luogo dove la montagna, la natura e lo sport fanno parte della vita quotidiana. Crescere tra i laghi e le vette patagoniche ha segnato fin da subito la mia strada, trasformando una passione d'infanzia nella mia professione. Nel corso degli anni ho portato la mia esperienza in giro per il mondo — dalla Svizzera al Giappone, passando per Andorra, la Francia e l'Italia. Oggi sono Istruttrice di Sci (ISIA Card) e Guida di Media Montagna (TD2). Il mio obiettivo? Aiutare le persone a vivere la montagna in sicurezza, che sia muovendo i primi passi sugli sci, esplorando sentieri alpini o semplicemente imparando a rispettare e ascoltare la natura.",
+        "INTRO_EYEBROW": "Chi sono",
+        "PLACE_EYEBROW": "Esperienza internazionale",
+        "STORY_EYEBROW": "Dalla Patagonia alle Alpi",
+        "QUOTE": "Insegnare la montagna significa insegnare a rispettarla."
     },
     "SKILL": {
         "TREK": "Conduzione trekking giornalieri e multi-day",
@@ -66,8 +70,8 @@
         "EM": "Gestione emergenze"
     },
     "CONTACTS": {
-        "TITLE": "Pronto per la prossima avventura?",
-        "SUBTITLE": "Che tu stia cercando un'istruttrice per la stagione invernale o una guida per le tue escursioni estive, parliamo del tuo progetto!"
+        "TITLE": "Conosciamoci",
+        "SUBTITLE": "Una scuola di sci, un club o un'organizzazione outdoor che cerca una persona per la prossima stagione? Scrivimi, mi farà piacere raccontarti di più."
     },
     "LOCATION": {
         "JP": "Giappone",
@@ -133,7 +137,7 @@
         "OUTDOOR_ACTIVITIES": "Organizzazione e conduzione di attività outdoor: trekking, roller ski, MTB, arrampicata e campeggio",
         "Y15_Y18": "Leader delle attività nel campo estivo dell'Orchestra Junior di Verbier per ragazzi dai 15 ai 18 anni",
         "Y3_Y6": "Leader delle attività nel campo estivo per bambini dai 3 ai 6 anni"
-    },  
+    },
     "EDUCATION": {
         "PROF": "Carriera di Scienze Motorie e Sportive",
         "SKI": "Istruttrice di Sci Livello 3",
@@ -156,5 +160,146 @@
         "PERSONAL_TRAINER": "Personal Trainer qualificato – Livello EQF 4",
         "NUCO": "Nuco Training",
         "TD1": "Tecnico di Escursionismo – Livello 1 (TD1)"
+    },
+    "SEO": {
+        "KEYWORDS": "maestra di sci, istruttrice di sci, lezioni di sci private, sci per bambini, scuola sci, guida di media montagna, accompagnatore di media montagna, guida escursionistica, trekking guidati, escursioni in montagna, outdoor education, campi estivi, ISIA, TD2, Wilderness First Responder, Andorra, Pirenei, Alpi, Verbier, Patagonia",
+        "HOME": {
+            "TITLE": "Catalina Fregonese | Maestra di Sci ISIA & Guida di Media Montagna",
+            "DESCRIPTION": "Maestra di sci ISIA e Guida di Media Montagna TD2: insegnamento dello sci, allenamento giovanile, trekking e outdoor education. Oltre 14 anni di esperienza tra Alpi, Pirenei, Patagonia e Giappone. Disponibile per nuove stagioni."
+        },
+        "WORK_EXPERIENCE": {
+            "TITLE": "Esperienze di lavoro | Maestra di sci e guida outdoor – Catalina Fregonese",
+            "DESCRIPTION": "Oltre 14 anni come maestra di sci, allenatrice e guida outdoor in Andorra, Svizzera, Francia, Giappone, Portogallo e Argentina."
+        },
+        "SKILLS": {
+            "TITLE": "Qualifiche e formazione | ISIA, TD2, WFR – Catalina Fregonese",
+            "DESCRIPTION": "Certificazioni ISIA, Guida di Media Montagna TD2, Wilderness First Responder, corso valanghe e primo soccorso outdoor. Lingue: spagnolo, inglese, italiano, portoghese."
+        },
+        "CONTACTS": {
+            "TITLE": "Contatti | Collaboriamo – Catalina Fregonese, maestra di sci e guida",
+            "DESCRIPTION": "Scuole di sci, club e organizzazioni outdoor: contattami per la prossima stagione invernale o estiva. Email, WhatsApp e Instagram."
+        }
+    },
+    "CTA": {
+        "CONTACT": "Contattami",
+        "JOURNEY": "Scopri il mio percorso",
+        "MEET": "Conosciamoci"
+    },
+    "HERO": {
+        "EYEBROW": "Dalla Patagonia alle Alpi",
+        "TITLE": "La montagna è il mio lavoro,",
+        "TITLE_HIGHLIGHT": "è la mia casa.",
+        "SUBTITLE": "Sono Catalina, maestra di sci ISIA e Guida di Media Montagna. Da oltre 14 anni accompagno bambini, ragazzi e adulti sulla neve e sui sentieri di tre continenti.",
+        "IMG_ALT": "Paesaggio alpino del Gran Paradiso con lago e larici",
+        "IMG_ALT_AUTUMN": "Larici autunnali che si specchiano in un lago di montagna",
+        "SCENE_WINTER": "Inverno",
+        "SCENE_AUTUMN": "Autunno"
+    },
+    "SERVICES": {
+        "EYEBROW": "Cosa so fare",
+        "TITLE": "Due stagioni, un'unica passione",
+        "SUBTITLE": "D'inverno sulla neve, d'estate sui sentieri. Scegli la stagione e scopri le competenze che porto in una squadra.",
+        "SKI": {
+            "TAG": "Sulla neve",
+            "TITLE": "Insegnamento dello sci",
+            "TEXT": "Lezioni individuali e di gruppo per bambini e adulti di ogni livello, con il metodo ISIA, tanta pazienza e attenzione alla sicurezza.",
+            "P1": "Bambini dai 3 anni e principianti assoluti",
+            "P2": "Perfezionamento tecnico per sciatori esperti",
+            "P3": "Insegno in spagnolo, inglese, italiano e portoghese"
+        },
+        "TREK": {
+            "TAG": "Sui sentieri",
+            "TITLE": "Conduzione di trekking",
+            "TEXT": "Guida di Media Montagna TD2: escursioni giornaliere e trekking di più giorni, dalla pianificazione dell'itinerario alla gestione del gruppo.",
+            "P1": "Pianificazione degli itinerari e gestione del rischio",
+            "P2": "Orientamento, cartografia e lettura del territorio",
+            "P3": "Gruppi internazionali di ragazzi e adulti"
+        },
+        "EDU": {
+            "TAG": "Sui sentieri",
+            "TITLE": "Outdoor education e campi estivi",
+            "TEXT": "Facilitatrice di attività all'aperto per scuole internazionali e campi estivi in Svizzera, Francia e Ungheria.",
+            "P1": "Gruppi di bambini e ragazzi dai 3 ai 18 anni",
+            "P2": "Arrampicata, MTB, roller ski e campeggio",
+            "P3": "Educazione ambientale e didattica della natura"
+        },
+        "TEAM": {
+            "TAG": "Sulla neve",
+            "TITLE": "Allenamento e gruppi giovanili",
+            "TEXT": "Allenatrice di sci alpino nei club, con esperienza nella gestione di categorie dai più piccoli fino agli agonisti.",
+            "P1": "Responsabile della categoria Pre-Pollets (4–6 anni) a Ordino Arcalís",
+            "P2": "Coordinamento dei gruppi U10–U12 al Club Andino Bariloche",
+            "P3": "Preparazione atletica per categorie U8–U16"
+        }
+    },
+    "WHY": {
+        "EYEBROW": "Il mio metodo",
+        "TITLE": "Cosa porto in ogni squadra",
+        "CERT": {
+            "TITLE": "Qualifiche ufficiali",
+            "TEXT": "ISIA Card per l'insegnamento dello sci e Guida di Media Montagna TD2."
+        },
+        "SAFETY": {
+            "TITLE": "Sicurezza prima di tutto",
+            "TEXT": "Wilderness First Responder, corso valanghe per guide e primo soccorso outdoor."
+        },
+        "LANG": {
+            "TITLE": "Quattro lingue",
+            "TEXT": "Spagnolo madrelingua, inglese avanzato, italiano e portoghese."
+        },
+        "WORLD": {
+            "TITLE": "Abituata a cambiare",
+            "TEXT": "Stagioni in sei Paesi: mi adatto in fretta a nuovi team, culture e montagne."
+        }
+    },
+    "WORK_PAGE": {
+        "EYEBROW": "Esperienze lavorative",
+        "TITLE": "Stagioni sulla neve e sui sentieri di tutto il mondo",
+        "SUBTITLE": "Scuole di sci, club sportivi, campi estivi e scuole internazionali: ogni esperienza ha aggiunto competenze, metodo e sicurezza.",
+        "LIST_EYEBROW": "Il mio percorso",
+        "LIST_TITLE": "Esperienze internazionali",
+        "BG_WORD": "Esperienze",
+        "SCROLL_HINT": "Scorri: la bandierina segue il sentiero, tappa dopo tappa.",
+        "NEXT": "Prossima tappa: la tua squadra?",
+        "STAT_ROLES": "Esperienze",
+        "STAT_COUNTRIES": "Paesi",
+        "STAT_SEASONS": "Stagioni"
+    },
+    "SKILLS_PAGE": {
+        "EYEBROW": "Corsi e qualifiche",
+        "TITLE": "Formazione continua per la tua sicurezza",
+        "SUBTITLE": "Certificazioni di sci, escursionismo, nivologia e primo soccorso in ambiente montano.",
+        "CORE": "Competenze chiave",
+        "CERT_EYEBROW": "Certificazioni",
+        "EDU_EYEBROW": "Studi",
+        "BG_WORD": "Qualifiche",
+        "CERT_TEXT": "Ogni corso è un passo in più verso la sicurezza di chi accompagno."
+    },
+    "CONTACTS_PAGE": {
+        "EYEBROW": "Contatti",
+        "IMG_ALT": "Sentiero di montagna tra i boschi",
+        "RESPONSE": "Rispondo personalmente a ogni richiesta",
+        "CTA_EMAIL": "Scrivi un'email",
+        "CTA_WHATSAPP": "Apri la chat",
+        "CTA_INSTAGRAM": "Segui le avventure"
+    },
+    "FOOTER": {
+        "ABOUT": "Maestra di sci ISIA e Guida di Media Montagna TD2. Oltre 14 anni sulla neve e sui sentieri tra Alpi, Pirenei, Patagonia e Giappone.",
+        "RIGHTS": "Tutti i diritti riservati",
+        "TAGLINE": "Sci · Trekking · Outdoor education"
+    },
+    "MARQUEE": {
+        "SKI": "Sci alpino",
+        "TREK": "Trekking",
+        "EDU": "Outdoor education",
+        "COACH": "Allenamento giovanile",
+        "CLIMB": "Arrampicata",
+        "SNOW": "Nivologia",
+        "FIRST_AID": "Primo soccorso",
+        "MAP": "Orientamento"
+    },
+    "SEASON": {
+        "WINTER": "Inverno",
+        "SUMMER": "Estate"
     }
 }

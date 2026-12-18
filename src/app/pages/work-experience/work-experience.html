@@ -1,32 +1,36 @@
-<section class="relative">
+<app-page-hero
+    eyebrow="WORK_PAGE.EYEBROW"
+    title="WORK_PAGE.TITLE"
+    subtitle="WORK_PAGE.SUBTITLE"
+    ridgeColor="#F6F2EA">
+</app-page-hero>
 
-    <!-- Copertina -->
-    <div class="h-[45vh] md:h-[55vh] overflow-hidden">
+<section class="relative topo-bg pt-10 pb-24 md:pb-32 overflow-hidden">
 
-        <img
-            src="assets/imgs/bariloche.jpg"
-            alt="Copertina"
-            class="w-full h-full object-cover">
+    <!-- Parola gigante di sfondo -->
+    <span class="pointer-events-none select-none absolute top-6 left-1/2 -translate-x-1/2 font-display font-semibold
+                 text-[22vw] leading-none text-outline text-accent/[0.06] whitespace-nowrap" aria-hidden="true">
+        {{ 'WORK_PAGE.BG_WORD' | translate }}
+    </span>
 
-    </div>
+    <div class="relative max-w-6xl mx-auto px-5 sm:px-8">
 
-</section>
-
-<main class="max-w-5xl mx-auto px-4 sm:px-6">
-
-    <section class="py-8">
-        <div class="text-center">
-            <h2 class="text-3xl font-bold">
-                Esperienze internazionali
-            </h2>
+        <!-- Riepilogo -->
+        <div class="grid grid-cols-3 gap-3 md:gap-6 max-w-3xl mx-auto" appReveal="up">
+            @for (stat of stats; track stat.label) {
+                <div class="text-center px-2 py-5 md:py-7 rounded-2xl bg-white border border-black/5 shadow-[0_20px_45px_-35px_rgba(39,60,83,0.7)]">
+                    <span class="block font-display text-4xl md:text-6xl font-semibold text-secondary leading-none" [appCountUp]="stat.value">{{ stat.value }}</span>
+                    <span class="block mt-2 text-[0.65rem] md:text-xs font-semibold uppercase tracking-[0.18em] text-accent/60">{{ stat.label | translate }}</span>
+                </div>
+            }
         </div>
 
-    </section>
+        <div class="text-center max-w-2xl mx-auto mt-20 mb-16" appReveal="up">
+            <span class="eyebrow">{{ 'WORK_PAGE.LIST_EYEBROW' | translate }}</span>
+            <h2 class="section-title mt-4">{{ 'WORK_PAGE.LIST_TITLE' | translate }}</h2>
+            <p class="section-lead mt-5">{{ 'WORK_PAGE.SCROLL_HINT' | translate }}</p>
+        </div>
 
-    <section class="py-8">
-        <app-timeline
-            [items]="events"
-        ></app-timeline>
-    </section>
-
-</main>
+        <app-trail-timeline [items]="events" theme="light" finish="WORK_PAGE.NEXT"></app-trail-timeline>
+    </div>
+</section>

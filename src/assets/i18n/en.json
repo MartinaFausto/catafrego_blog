@@ -55,7 +55,11 @@
         "PLACE": "Every place leaves a mark",
         "PLACE_SUBTITLE": "The countries highlighted on the map represent the places where I had the opportunity to work and grow. Each of them contributed to developing new skills, greater adaptability, and a more international vision of my professional journey.",
         "MY_STORY": "My story",
-        "MY_STORY_SUBTITLE": "My story begins in Bariloche, in the heart of Argentine Patagonia, a place where mountains, nature, and sports are part of daily life. Growing up among Patagonian lakes and peaks shaped my path early on, turning a childhood passion into my profession. Over the years, I've brought my experience across the globe — from Switzerland to Japan, through Andorra, France, and Italy. Today, I am a Ski Instructor (ISIA Stamp) and Mountain Leader (TD2). My goal? To help people experience the mountains safely, whether taking their first steps on skis, exploring alpine trails, or simply learning to respect and listen to nature."
+        "MY_STORY_SUBTITLE": "My story begins in Bariloche, in the heart of Argentine Patagonia, a place where mountains, nature, and sports are part of daily life. Growing up among Patagonian lakes and peaks shaped my path early on, turning a childhood passion into my profession. Over the years, I've brought my experience across the globe — from Switzerland to Japan, through Andorra, France, and Italy. Today, I am a Ski Instructor (ISIA Stamp) and Mountain Leader (TD2). My goal? To help people experience the mountains safely, whether taking their first steps on skis, exploring alpine trails, or simply learning to respect and listen to nature.",
+        "INTRO_EYEBROW": "About me",
+        "PLACE_EYEBROW": "International experience",
+        "STORY_EYEBROW": "From Patagonia to the Alps",
+        "QUOTE": "Teaching the mountains means teaching respect for them."
     },
     "SKILL": {
         "TREK": "Leading day and multi-day treks",
@@ -66,8 +70,8 @@
         "EM": "Emergency management"
     },
     "CONTACTS": {
-        "TITLE": "Ready for the next adventure?",
-        "SUBTITLE": "Whether you are looking for an instructor for the winter season or a guide for your summer hikes, let's talk about your project!"
+        "TITLE": "Let's meet",
+        "SUBTITLE": "A ski school, club or outdoor organisation looking for someone for the next season? Write to me, I'd love to tell you more."
     },
     "LOCATION": {
         "JP": "Japan",
@@ -156,5 +160,146 @@
         "PERSONAL_TRAINER": "Qualified Personal Trainer – EQF Level 4",
         "NUCO": "Nuco Training",
         "TD1": "Trekking Technician – Level 1 (TD1)"
+    },
+    "SEO": {
+        "KEYWORDS": "ski instructor, private ski lessons, ski lessons for kids, ski school, mountain guide, mountain leader, hiking guide, guided hikes, guided treks, outdoor education, summer camps, ISIA, TD2, Wilderness First Responder, Andorra, Pyrenees, Alps, Verbier, Patagonia",
+        "HOME": {
+            "TITLE": "Catalina Fregonese | ISIA Ski Instructor & Mountain Leader",
+            "DESCRIPTION": "ISIA ski instructor and TD2 mountain leader: ski teaching, youth coaching, hiking and outdoor education. Over 14 years across the Alps, Pyrenees, Patagonia and Japan. Available for new seasons."
+        },
+        "WORK_EXPERIENCE": {
+            "TITLE": "Work experience | Ski instructor & outdoor guide – Catalina Fregonese",
+            "DESCRIPTION": "Over 14 years as a ski instructor, coach and outdoor guide in Andorra, Switzerland, France, Japan, Portugal and Argentina."
+        },
+        "SKILLS": {
+            "TITLE": "Qualifications & training | ISIA, TD2, WFR – Catalina Fregonese",
+            "DESCRIPTION": "ISIA certification, TD2 mountain leader, Wilderness First Responder, avalanche course and outdoor first aid. Languages: Spanish, English, Italian, Portuguese."
+        },
+        "CONTACTS": {
+            "TITLE": "Contact | Let's work together – Catalina Fregonese, ski instructor & guide",
+            "DESCRIPTION": "Ski schools, clubs and outdoor organisations: get in touch about the next winter or summer season. Email, WhatsApp and Instagram."
+        }
+    },
+    "CTA": {
+        "CONTACT": "Contact me",
+        "JOURNEY": "See my journey",
+        "MEET": "Let's meet"
+    },
+    "HERO": {
+        "EYEBROW": "From Patagonia to the Alps",
+        "TITLE": "The mountains are my work,",
+        "TITLE_HIGHLIGHT": "and my home.",
+        "SUBTITLE": "I'm Catalina, ISIA ski instructor and mountain leader. For over 14 years I've guided kids, teens and adults on snow and trails across three continents.",
+        "IMG_ALT": "Alpine landscape in Gran Paradiso with a lake and larch trees",
+        "IMG_ALT_AUTUMN": "Autumn larches reflected in a mountain lake",
+        "SCENE_WINTER": "Winter",
+        "SCENE_AUTUMN": "Autumn"
+    },
+    "SERVICES": {
+        "EYEBROW": "What I do",
+        "TITLE": "Two seasons, one passion",
+        "SUBTITLE": "On snow in winter, on trails in summer. Pick a season and see the skills I bring to a team.",
+        "SKI": {
+            "TAG": "On snow",
+            "TITLE": "Ski teaching",
+            "TEXT": "Private and group lessons for kids and adults of every level, with the ISIA method, plenty of patience and a focus on safety.",
+            "P1": "Children from age 3 and complete beginners",
+            "P2": "Technique coaching for advanced skiers",
+            "P3": "I teach in Spanish, English, Italian and Portuguese"
+        },
+        "TREK": {
+            "TAG": "On trails",
+            "TITLE": "Leading hikes and treks",
+            "TEXT": "TD2 mountain leader: day hikes and multi-day treks, from route planning to group management.",
+            "P1": "Route planning and risk management",
+            "P2": "Navigation, map reading and terrain skills",
+            "P3": "International groups of teens and adults"
+        },
+        "EDU": {
+            "TAG": "On trails",
+            "TITLE": "Outdoor education and summer camps",
+            "TEXT": "Outdoor activity facilitator for international schools and summer camps in Switzerland, France and Hungary.",
+            "P1": "Groups of children and teens aged 3–18",
+            "P2": "Climbing, MTB, roller ski and camping",
+            "P3": "Environmental and nature education"
+        },
+        "TEAM": {
+            "TAG": "On snow",
+            "TITLE": "Coaching and youth groups",
+            "TEXT": "Alpine ski coach in clubs, experienced in leading categories from the youngest kids up to racers.",
+            "P1": "Head of the Pre-Pollets category (ages 4–6) in Ordino Arcalís",
+            "P2": "U10–U12 group coordinator at Club Andino Bariloche",
+            "P3": "Physical training for U8–U16 categories"
+        }
+    },
+    "WHY": {
+        "EYEBROW": "My approach",
+        "TITLE": "What I bring to every team",
+        "CERT": {
+            "TITLE": "Official qualifications",
+            "TEXT": "ISIA Card for ski teaching and TD2 mountain leader."
+        },
+        "SAFETY": {
+            "TITLE": "Safety first",
+            "TEXT": "Wilderness First Responder, avalanche course for guides and outdoor first aid."
+        },
+        "LANG": {
+            "TITLE": "Four languages",
+            "TEXT": "Native Spanish, advanced English, Italian and Portuguese."
+        },
+        "WORLD": {
+            "TITLE": "Quick to adapt",
+            "TEXT": "Seasons in six countries: I settle fast into new teams, cultures and mountains."
+        }
+    },
+    "WORK_PAGE": {
+        "EYEBROW": "Work experience",
+        "TITLE": "Seasons on snow and trails around the world",
+        "SUBTITLE": "Ski schools, sports clubs, summer camps and international schools: every role added skills, method and safety.",
+        "LIST_EYEBROW": "My journey",
+        "LIST_TITLE": "International experience",
+        "BG_WORD": "Experience",
+        "SCROLL_HINT": "Scroll: the flag follows the trail, stop after stop.",
+        "NEXT": "Next stop: your team?",
+        "STAT_ROLES": "Roles",
+        "STAT_COUNTRIES": "Countries",
+        "STAT_SEASONS": "Seasons"
+    },
+    "SKILLS_PAGE": {
+        "EYEBROW": "Courses & qualifications",
+        "TITLE": "Ongoing training for your safety",
+        "SUBTITLE": "Certifications in skiing, hiking, snow science and mountain first aid.",
+        "CORE": "Core skills",
+        "CERT_EYEBROW": "Certifications",
+        "EDU_EYEBROW": "Education",
+        "BG_WORD": "Qualified",
+        "CERT_TEXT": "Every course is one more step towards the safety of the people I lead."
+    },
+    "CONTACTS_PAGE": {
+        "EYEBROW": "Contact",
+        "IMG_ALT": "Mountain trail through the woods",
+        "RESPONSE": "I reply personally to every request",
+        "CTA_EMAIL": "Send an email",
+        "CTA_WHATSAPP": "Open chat",
+        "CTA_INSTAGRAM": "Follow the adventures"
+    },
+    "FOOTER": {
+        "ABOUT": "ISIA ski instructor and TD2 mountain leader. Over 14 years on snow and trails across the Alps, Pyrenees, Patagonia and Japan.",
+        "RIGHTS": "All rights reserved",
+        "TAGLINE": "Ski · Hiking · Outdoor education"
+    },
+    "MARQUEE": {
+        "SKI": "Alpine skiing",
+        "TREK": "Hiking",
+        "EDU": "Outdoor education",
+        "COACH": "Youth coaching",
+        "CLIMB": "Climbing",
+        "SNOW": "Snow science",
+        "FIRST_AID": "First aid",
+        "MAP": "Navigation"
+    },
+    "SEASON": {
+        "WINTER": "Winter",
+        "SUMMER": "Summer"
     }
 }

@@ -55,7 +55,11 @@
         "PLACE": "Cada lugar deixa uma marca",
         "PLACE_SUBTITLE": "Os países destacados no mapa representam os locais onde tive a oportunidade de trabalhar e crescer. Cada um deles contribuiu para desenvolver novas competências, uma maior capacidade de adaptação e uma visão mais internacional do meu percurso profissional.",
         "MY_STORY": "A minha história",
-        "MY_STORY_SUBTITLE": "A minha história começa em Bariloche, no coração da Patagónia argentina, um lugar onde a montanha, a natureza e o desporto fazem parte do dia a dia. Crescer entre os lagos e os cumes patagónicos definiu desde cedo o meu caminho, transformando uma paixão de infância na minha profissão. Ao longo dos anos, levei a minha experiência pelo mundo fora — da Suíça ao Japão, passando por Andorra, França e Itália. Hoje sou Instrutora de Esqui (ISIA Card) e Guia de Média Montanha (TD2). O meu objetivo? Ajudar as pessoas a viver a montanha em segurança, seja a dar os primeiros passos sobre os esquis, a explorar trilhos alpinos ou simplesmente a aprender a respeitar e escutar a natureza."
+        "MY_STORY_SUBTITLE": "A minha história começa em Bariloche, no coração da Patagónia argentina, um lugar onde a montanha, a natureza e o desporto fazem parte do dia a dia. Crescer entre os lagos e os cumes patagónicos definiu desde cedo o meu caminho, transformando uma paixão de infância na minha profissão. Ao longo dos anos, levei a minha experiência pelo mundo fora — da Suíça ao Japão, passando por Andorra, França e Itália. Hoje sou Instrutora de Esqui (ISIA Card) e Guia de Média Montanha (TD2). O meu objetivo? Ajudar as pessoas a viver a montanha em segurança, seja a dar os primeiros passos sobre os esquis, a explorar trilhos alpinos ou simplesmente a aprender a respeitar e escutar a natureza.",
+        "INTRO_EYEBROW": "Quem sou",
+        "PLACE_EYEBROW": "Experiência internacional",
+        "STORY_EYEBROW": "Da Patagónia aos Alpes",
+        "QUOTE": "Ensinar a montanha é ensinar a respeitá-la."
     },
     "SKILL": {
         "TREK": "Condução de trekkings de um dia e vários dias",
@@ -66,8 +70,8 @@
         "EM": "Gestão de emergências"
     },
     "CONTACTS": {
-        "TITLE": "Pronto para a próxima aventura?",
-        "SUBTITLE": "Quer procures uma instrutora para a temporada de inverno ou uma guia para as tuas excursões de verão, vamos falar sobre o teu projeto!"
+        "TITLE": "Vamos conhecer-nos",
+        "SUBTITLE": "Uma escola de esqui, um clube ou uma organização outdoor à procura de alguém para a próxima temporada? Escreve-me, terei todo o gosto em contar-te mais."
     },
     "LOCATION": {
         "JP": "Japão",
@@ -156,5 +160,146 @@
         "PERSONAL_TRAINER": "Personal Trainer qualificado – Nível EQF 4",
         "NUCO": "Nuco Training",
         "TD1": "Técnico de Caminhada – Nível 1 (TD1)"
+    },
+    "SEO": {
+        "KEYWORDS": "instrutora de esqui, aulas de esqui particulares, esqui para crianças, escola de esqui, guia de média montanha, guia de trekking, caminhadas guiadas, trilhas guiadas, educação outdoor, campos de férias, ISIA, TD2, Wilderness First Responder, Andorra, Pirenéus, Alpes, Porto, Patagónia",
+        "HOME": {
+            "TITLE": "Catalina Fregonese | Instrutora de Esqui ISIA e Guia de Média Montanha",
+            "DESCRIPTION": "Instrutora de esqui ISIA e Guia de Média Montanha TD2: ensino de esqui, treino de jovens, trekking e educação outdoor. Mais de 14 anos entre Alpes, Pirenéus, Patagónia e Japão. Disponível para novas temporadas."
+        },
+        "WORK_EXPERIENCE": {
+            "TITLE": "Experiência profissional | Instrutora de esqui e guia outdoor – Catalina Fregonese",
+            "DESCRIPTION": "Mais de 14 anos como instrutora de esqui, treinadora e guia outdoor em Andorra, Suíça, França, Japão, Portugal e Argentina."
+        },
+        "SKILLS": {
+            "TITLE": "Qualificações e formação | ISIA, TD2, WFR – Catalina Fregonese",
+            "DESCRIPTION": "Certificação ISIA, Guia de Média Montanha TD2, Wilderness First Responder, curso de avalanches e primeiros socorros outdoor. Idiomas: espanhol, inglês, italiano, português."
+        },
+        "CONTACTS": {
+            "TITLE": "Contactos | Vamos colaborar – Catalina Fregonese, instrutora de esqui e guia",
+            "DESCRIPTION": "Escolas de esqui, clubes e organizações outdoor: fale comigo para a próxima temporada de inverno ou verão. Email, WhatsApp e Instagram."
+        }
+    },
+    "CTA": {
+        "CONTACT": "Contacta-me",
+        "JOURNEY": "Descobre o meu percurso",
+        "MEET": "Vamos conhecer-nos"
+    },
+    "HERO": {
+        "EYEBROW": "Da Patagónia aos Alpes",
+        "TITLE": "A montanha é o meu trabalho,",
+        "TITLE_HIGHLIGHT": "e a minha casa.",
+        "SUBTITLE": "Sou a Catalina, instrutora de esqui ISIA e Guia de Média Montanha. Há mais de 14 anos acompanho crianças, jovens e adultos na neve e nos trilhos de três continentes.",
+        "IMG_ALT": "Paisagem alpina do Gran Paradiso com lago e lariços",
+        "IMG_ALT_AUTUMN": "Lariços de outono refletidos num lago de montanha",
+        "SCENE_WINTER": "Inverno",
+        "SCENE_AUTUMN": "Outono"
+    },
+    "SERVICES": {
+        "EYEBROW": "O que sei fazer",
+        "TITLE": "Duas temporadas, uma só paixão",
+        "SUBTITLE": "No inverno na neve, no verão nos trilhos. Escolhe a temporada e descobre o que trago para uma equipa.",
+        "SKI": {
+            "TAG": "Na neve",
+            "TITLE": "Ensino de esqui",
+            "TEXT": "Aulas individuais e de grupo para crianças e adultos de todos os níveis, com método ISIA, muita paciência e atenção à segurança.",
+            "P1": "Crianças a partir dos 3 anos e principiantes absolutos",
+            "P2": "Aperfeiçoamento técnico para esquiadores experientes",
+            "P3": "Ensino em espanhol, inglês, italiano e português"
+        },
+        "TREK": {
+            "TAG": "Nos trilhos",
+            "TITLE": "Condução de trekking",
+            "TEXT": "Guia de Média Montanha TD2: caminhadas de um dia e trekking de vários dias, do planeamento do percurso à gestão do grupo.",
+            "P1": "Planeamento de percursos e gestão do risco",
+            "P2": "Orientação, cartografia e leitura do terreno",
+            "P3": "Grupos internacionais de jovens e adultos"
+        },
+        "EDU": {
+            "TAG": "Nos trilhos",
+            "TITLE": "Educação outdoor e campos de férias",
+            "TEXT": "Facilitadora de atividades ao ar livre para escolas internacionais e campos de férias na Suíça, França e Hungria.",
+            "P1": "Grupos de crianças e jovens dos 3 aos 18 anos",
+            "P2": "Escalada, BTT, roller ski e campismo",
+            "P3": "Educação ambiental e na natureza"
+        },
+        "TEAM": {
+            "TAG": "Na neve",
+            "TITLE": "Treino e grupos jovens",
+            "TEXT": "Treinadora de esqui alpino em clubes, com experiência a gerir categorias desde os mais pequenos até à competição.",
+            "P1": "Responsável pela categoria Pre-Pollets (4–6 anos) em Ordino Arcalís",
+            "P2": "Coordenadora dos grupos U10–U12 no Club Andino Bariloche",
+            "P3": "Preparação física das categorias U8–U16"
+        }
+    },
+    "WHY": {
+        "EYEBROW": "O meu método",
+        "TITLE": "O que trago para cada equipa",
+        "CERT": {
+            "TITLE": "Qualificações oficiais",
+            "TEXT": "ISIA Card para o ensino do esqui e Guia de Média Montanha TD2."
+        },
+        "SAFETY": {
+            "TITLE": "Segurança em primeiro lugar",
+            "TEXT": "Wilderness First Responder, curso de avalanches para guias e primeiros socorros outdoor."
+        },
+        "LANG": {
+            "TITLE": "Quatro línguas",
+            "TEXT": "Espanhol nativo, inglês avançado, italiano e português."
+        },
+        "WORLD": {
+            "TITLE": "Adapto-me depressa",
+            "TEXT": "Temporadas em seis países: integro-me depressa em novas equipas, culturas e montanhas."
+        }
+    },
+    "WORK_PAGE": {
+        "EYEBROW": "Experiência profissional",
+        "TITLE": "Temporadas na neve e nos trilhos do mundo",
+        "SUBTITLE": "Escolas de esqui, clubes desportivos, campos de férias e escolas internacionais: cada experiência trouxe competências, método e segurança.",
+        "LIST_EYEBROW": "O meu percurso",
+        "LIST_TITLE": "Experiências internacionais",
+        "BG_WORD": "Experiência",
+        "SCROLL_HINT": "Desliza: a bandeirinha segue o trilho, etapa a etapa.",
+        "NEXT": "Próxima etapa: a tua equipa?",
+        "STAT_ROLES": "Experiências",
+        "STAT_COUNTRIES": "Países",
+        "STAT_SEASONS": "Temporadas"
+    },
+    "SKILLS_PAGE": {
+        "EYEBROW": "Cursos e qualificações",
+        "TITLE": "Formação contínua para a tua segurança",
+        "SUBTITLE": "Certificações em esqui, caminhada, nivologia e primeiros socorros em montanha.",
+        "CORE": "Competências-chave",
+        "CERT_EYEBROW": "Certificações",
+        "EDU_EYEBROW": "Estudos",
+        "BG_WORD": "Qualificações",
+        "CERT_TEXT": "Cada curso é mais um passo para a segurança de quem acompanho."
+    },
+    "CONTACTS_PAGE": {
+        "EYEBROW": "Contactos",
+        "IMG_ALT": "Trilho de montanha entre bosques",
+        "RESPONSE": "Respondo pessoalmente a cada pedido",
+        "CTA_EMAIL": "Enviar email",
+        "CTA_WHATSAPP": "Abrir conversa",
+        "CTA_INSTAGRAM": "Segue as aventuras"
+    },
+    "FOOTER": {
+        "ABOUT": "Instrutora de esqui ISIA e Guia de Média Montanha TD2. Mais de 14 anos na neve e nos trilhos entre Alpes, Pirenéus, Patagónia e Japão.",
+        "RIGHTS": "Todos os direitos reservados",
+        "TAGLINE": "Esqui · Trekking · Educação outdoor"
+    },
+    "MARQUEE": {
+        "SKI": "Esqui alpino",
+        "TREK": "Trekking",
+        "EDU": "Educação outdoor",
+        "COACH": "Treino de jovens",
+        "CLIMB": "Escalada",
+        "SNOW": "Nivologia",
+        "FIRST_AID": "Primeiros socorros",
+        "MAP": "Orientação"
+    },
+    "SEASON": {
+        "WINTER": "Inverno",
+        "SUMMER": "Verão"
     }
 }

@@ -1,0 +1,42 @@
+<!-- Scene: inverno con neve, poi autunno con foglie (dissolvenza) -->
+@for (scene of scenes; track scene.image; let i = $index) {
+    <div class="hero-scene" [class.is-active]="current() === i" [attr.aria-hidden]="current() !== i">
+        <img
+            appParallax
+            [speed]="parallax"
+            [scale]="1.15"
+            [src]="scene.image"
+            [alt]="scene.alt | translate"
+            [attr.fetchpriority]="i === 0 ? 'high' : null"
+            [attr.loading]="i === 0 ? null : 'lazy'"
+            class="absolute inset-0 w-full h-full object-cover"
+            [style.object-position]="scene.position">
+    </div>
+}
+
+<div class="absolute inset-0" [ngClass]="overlay"></div>
+
+<!-- Neve e foglie -->
+@for (scene of scenes; track scene.image; let i = $index) {
+    <div class="hero-scene" [class.is-active]="current() === i">
+        <app-snowfall [mode]="scene.particles" [density]="scene.particles === 'leaves' ? 55 : 80" [active]="current() === i"></app-snowfall>
+    </div>
+}
+
+<!-- Indicatori delle scene -->
+<div class="hidden sm:flex absolute z-20 right-8 items-center gap-2" [ngClass]="controlsClass">
+    @for (scene of scenes; track scene.image; let i = $index) {
+        <button type="button" class="scene-dot" [class.is-active]="current() === i"
+                [attr.aria-label]="scene.label | translate" (click)="show(i)">
+            @if (scene.particles === 'snow') {
+                <svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                    <path d="M12 2v20M4.9 7l14.2 10M4.9 17L19.1 7M9.5 3.5L12 6l2.5-2.5M9.5 20.5L12 18l2.5 2.5"/>
+                </svg>
+            } @else {
+                <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true">
+                    <path d="M20 4c-8 0-14 4-14 11 0 1.6.4 3 1 4l-3 3 1.4 1.4 3-3c1 .6 2.4 1 4 1 7 0 7.6-9 7.6-17.4zM9 16c2-4 5-7 9-9-3 3-5.5 6-7.6 10.2z"/>
+                </svg>
+            }
+        </button>
+    }
+</div>

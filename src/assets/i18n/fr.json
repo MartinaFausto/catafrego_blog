@@ -55,7 +55,11 @@
         "PLACE": "Chaque endroit laisse une empreinte",
         "PLACE_SUBTITLE": "Les pays mis en évidence sur la carte représentent les lieux où j'ai eu l'opportunité de travailler et d'évoluer. Chacun d'entre eux a contribué à développer de nouvelles compétences, une plus grande capacité d'adaptation et une vision plus internationale de mon parcours professionnel.",
         "MY_STORY": "Mon histoire",
-        "MY_STORY_SUBTITLE": "Mon histoire commence à Bariloche, au cœur de la Patagonie argentine, un endroit où la montagne, la nature et le sport font partie du quotidien. Grandir entre les lacs et les sommets patagoniens a très tôt tracé ma voie, transformant une passion d'enfance en ma profession. Au fil des ans, j'ai apporté mon expérience à travers le monde — de la Suisse au Japon, en passant par Andorre, la France et l'Italie. Aujourd'hui, je suis Monitrice de Ski (Tampoin ISIA) et Accompagnatrice en Moyenne Montagne (TD2). Mon objectif ? Aider les gens à vivre la montagne en toute sécurité, que ce soit pour faire leurs premiers pas à ski, explorer des sentiers alpins ou simplement apprendre à respecter et écouter la nature."
+        "MY_STORY_SUBTITLE": "Mon histoire commence à Bariloche, au cœur de la Patagonie argentine, un endroit où la montagne, la nature et le sport font partie du quotidien. Grandir entre les lacs et les sommets patagoniens a très tôt tracé ma voie, transformant une passion d'enfance en ma profession. Au fil des ans, j'ai apporté mon expérience à travers le monde — de la Suisse au Japon, en passant par Andorre, la France et l'Italie. Aujourd'hui, je suis Monitrice de Ski (Tampoin ISIA) et Accompagnatrice en Moyenne Montagne (TD2). Mon objectif ? Aider les gens à vivre la montagne en toute sécurité, que ce soit pour faire leurs premiers pas à ski, explorer des sentiers alpins ou simplement apprendre à respecter et écouter la nature.",
+        "INTRO_EYEBROW": "Qui suis-je",
+        "PLACE_EYEBROW": "Expérience internationale",
+        "STORY_EYEBROW": "De la Patagonie aux Alpes",
+        "QUOTE": "Enseigner la montagne, c'est apprendre à la respecter."
     },
     "SKILL": {
         "TREK": "Encadrement de trekkings à la journée et itinérants",
@@ -66,8 +70,8 @@
         "EM": "Gestion des urgences"
     },
     "CONTACTS": {
-        "TITLE": "Prêt pour la prochaine aventure ?",
-        "SUBTITLE": "Que vous cherchiez une monitrice pour la saison hivernale ou une guide pour vos randonnées estivales, parlons de votre projet !"
+        "TITLE": "Faisons connaissance",
+        "SUBTITLE": "Une école de ski, un club ou une organisation outdoor à la recherche de quelqu'un pour la prochaine saison ? Écrivez-moi, je serai ravie de vous en dire plus."
     },
     "LOCATION": {
         "JP": "Japon",
@@ -156,5 +160,146 @@
         "PERSONAL_TRAINER": "Coach Personnel qualifié – Niveau EQF 4",
         "NUCO": "Nuco Training",
         "TD1": "Technicien de Randonnée – Niveau 1 (TD1)"
+    },
+    "SEO": {
+        "KEYWORDS": "monitrice de ski, cours de ski privés, cours de ski enfants, école de ski, accompagnatrice en moyenne montagne, guide de randonnée, randonnées guidées, trekking, éducation outdoor, colonies de vacances, ISIA, TD2, Wilderness First Responder, Andorre, Pyrénées, Alpes, Verbier, Annecy, Patagonie",
+        "HOME": {
+            "TITLE": "Catalina Fregonese | Monitrice de ski ISIA & Accompagnatrice en montagne",
+            "DESCRIPTION": "Monitrice de ski ISIA et accompagnatrice en moyenne montagne TD2 : enseignement du ski, entraînement des jeunes, randonnée et éducation outdoor. Plus de 14 ans entre Alpes, Pyrénées, Patagonie et Japon. Disponible pour de nouvelles saisons."
+        },
+        "WORK_EXPERIENCE": {
+            "TITLE": "Expériences | Monitrice de ski et guide outdoor – Catalina Fregonese",
+            "DESCRIPTION": "Plus de 14 ans comme monitrice de ski, entraîneuse et guide outdoor en Andorre, Suisse, France, Japon, Portugal et Argentine."
+        },
+        "SKILLS": {
+            "TITLE": "Diplômes & formation | ISIA, TD2, WFR – Catalina Fregonese",
+            "DESCRIPTION": "Certification ISIA, accompagnatrice en moyenne montagne TD2, Wilderness First Responder, formation avalanche et premiers secours outdoor. Langues : espagnol, anglais, italien, portugais."
+        },
+        "CONTACTS": {
+            "TITLE": "Contact | Travaillons ensemble – Catalina Fregonese, monitrice de ski et guide",
+            "DESCRIPTION": "Écoles de ski, clubs et organisations outdoor : écrivez-moi pour la prochaine saison d'hiver ou d'été. Email, WhatsApp et Instagram."
+        }
+    },
+    "CTA": {
+        "CONTACT": "Me contacter",
+        "JOURNEY": "Découvrir mon parcours",
+        "MEET": "Faisons connaissance"
+    },
+    "HERO": {
+        "EYEBROW": "De la Patagonie aux Alpes",
+        "TITLE": "La montagne est mon métier,",
+        "TITLE_HIGHLIGHT": "et ma maison.",
+        "SUBTITLE": "Je suis Catalina, monitrice de ski ISIA et accompagnatrice en moyenne montagne. Depuis plus de 14 ans, j'accompagne enfants, ados et adultes sur la neige et les sentiers de trois continents.",
+        "IMG_ALT": "Paysage alpin du Grand Paradis avec lac et mélèzes",
+        "IMG_ALT_AUTUMN": "Mélèzes d'automne se reflétant dans un lac de montagne",
+        "SCENE_WINTER": "Hiver",
+        "SCENE_AUTUMN": "Automne"
+    },
+    "SERVICES": {
+        "EYEBROW": "Ce que je sais faire",
+        "TITLE": "Deux saisons, une seule passion",
+        "SUBTITLE": "L'hiver sur la neige, l'été sur les sentiers. Choisissez la saison et découvrez ce que j'apporte à une équipe.",
+        "SKI": {
+            "TAG": "Sur la neige",
+            "TITLE": "Enseignement du ski",
+            "TEXT": "Cours particuliers et collectifs pour enfants et adultes de tous niveaux, avec la méthode ISIA, beaucoup de patience et le souci de la sécurité.",
+            "P1": "Enfants dès 3 ans et grands débutants",
+            "P2": "Perfectionnement technique pour skieurs confirmés",
+            "P3": "J'enseigne en espagnol, anglais, italien et portugais"
+        },
+        "TREK": {
+            "TAG": "Sur les sentiers",
+            "TITLE": "Encadrement de randonnées",
+            "TEXT": "Accompagnatrice en moyenne montagne TD2 : randonnées à la journée et treks de plusieurs jours, de la préparation de l'itinéraire à la gestion du groupe.",
+            "P1": "Préparation d'itinéraires et gestion du risque",
+            "P2": "Orientation, cartographie et lecture du terrain",
+            "P3": "Groupes internationaux d'ados et d'adultes"
+        },
+        "EDU": {
+            "TAG": "Sur les sentiers",
+            "TITLE": "Éducation outdoor et colonies",
+            "TEXT": "Animatrice d'activités de plein air pour écoles internationales et colonies en Suisse, en France et en Hongrie.",
+            "P1": "Groupes d'enfants et d'ados de 3 à 18 ans",
+            "P2": "Escalade, VTT, roller ski et camping",
+            "P3": "Éducation à l'environnement et à la nature"
+        },
+        "TEAM": {
+            "TAG": "Sur la neige",
+            "TITLE": "Entraînement et groupes jeunes",
+            "TEXT": "Entraîneuse de ski alpin en club, habituée à encadrer des catégories des tout-petits jusqu'aux compétiteurs.",
+            "P1": "Responsable de la catégorie Pre-Pollets (4–6 ans) à Ordino Arcalís",
+            "P2": "Coordinatrice des groupes U10–U12 au Club Andino Bariloche",
+            "P3": "Préparation physique des catégories U8–U16"
+        }
+    },
+    "WHY": {
+        "EYEBROW": "Ma méthode",
+        "TITLE": "Ce que j'apporte à chaque équipe",
+        "CERT": {
+            "TITLE": "Diplômes officiels",
+            "TEXT": "ISIA Card pour l'enseignement du ski et accompagnatrice en moyenne montagne TD2."
+        },
+        "SAFETY": {
+            "TITLE": "La sécurité avant tout",
+            "TEXT": "Wilderness First Responder, formation avalanche pour guides et premiers secours outdoor."
+        },
+        "LANG": {
+            "TITLE": "Quatre langues",
+            "TEXT": "Espagnol langue maternelle, anglais avancé, italien et portugais."
+        },
+        "WORLD": {
+            "TITLE": "Je m'adapte vite",
+            "TEXT": "Des saisons dans six pays : je m'intègre vite à de nouvelles équipes, cultures et montagnes."
+        }
+    },
+    "WORK_PAGE": {
+        "EYEBROW": "Expériences professionnelles",
+        "TITLE": "Des saisons sur la neige et les sentiers du monde entier",
+        "SUBTITLE": "Écoles de ski, clubs sportifs, colonies et écoles internationales : chaque expérience a apporté compétences, méthode et sécurité.",
+        "LIST_EYEBROW": "Mon parcours",
+        "LIST_TITLE": "Expériences internationales",
+        "BG_WORD": "Expériences",
+        "SCROLL_HINT": "Faites défiler : le petit drapeau suit le sentier, étape après étape.",
+        "NEXT": "Prochaine étape : votre équipe ?",
+        "STAT_ROLES": "Expériences",
+        "STAT_COUNTRIES": "Pays",
+        "STAT_SEASONS": "Saisons"
+    },
+    "SKILLS_PAGE": {
+        "EYEBROW": "Formations et diplômes",
+        "TITLE": "Une formation continue pour votre sécurité",
+        "SUBTITLE": "Certifications en ski, randonnée, nivologie et premiers secours en montagne.",
+        "CORE": "Compétences clés",
+        "CERT_EYEBROW": "Certifications",
+        "EDU_EYEBROW": "Études",
+        "BG_WORD": "Diplômes",
+        "CERT_TEXT": "Chaque formation est un pas de plus vers la sécurité des personnes que j'accompagne."
+    },
+    "CONTACTS_PAGE": {
+        "EYEBROW": "Contact",
+        "IMG_ALT": "Sentier de montagne en forêt",
+        "RESPONSE": "Je réponds personnellement à chaque demande",
+        "CTA_EMAIL": "Envoyer un email",
+        "CTA_WHATSAPP": "Ouvrir la discussion",
+        "CTA_INSTAGRAM": "Suivre les aventures"
+    },
+    "FOOTER": {
+        "ABOUT": "Monitrice de ski ISIA et accompagnatrice en moyenne montagne TD2. Plus de 14 ans sur la neige et les sentiers entre Alpes, Pyrénées, Patagonie et Japon.",
+        "RIGHTS": "Tous droits réservés",
+        "TAGLINE": "Ski · Randonnée · Éducation outdoor"
+    },
+    "MARQUEE": {
+        "SKI": "Ski alpin",
+        "TREK": "Randonnée",
+        "EDU": "Éducation outdoor",
+        "COACH": "Entraînement jeunes",
+        "CLIMB": "Escalade",
+        "SNOW": "Nivologie",
+        "FIRST_AID": "Premiers secours",
+        "MAP": "Orientation"
+    },
+    "SEASON": {
+        "WINTER": "Hiver",
+        "SUMMER": "Été"
     }
 }

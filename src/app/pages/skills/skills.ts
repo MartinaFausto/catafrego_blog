@@ -1,12 +1,11 @@
 import { Component } from '@angular/core';
-import { CvDownloader } from '../../components/cv-downloader/cv-downloader';
-import { CardModule } from 'primeng/card';
-import { TagModule } from 'primeng/tag';
 import { LANGUAGE_CODES } from '../../utils/translate-utility';
-import { DividerModule } from 'primeng/divider';
 import { TranslatePipe } from '@ngx-translate/core';
 import { COURSE, EDUCATION, LANGUAGE_LEVEL, LOCATION, MONTHS } from '../../shared/const-translation';
-import { Timeline } from '../../components/timeline/timeline';
+import { TrailTimeline, TrailItem } from '../../components/trail-timeline/trail-timeline';
+import { Ridge } from '../../shared/motion/ridge';
+import { PageHero } from '../../components/page-hero/page-hero';
+import { Reveal } from '../../shared/motion/reveal';
 import { COLOR } from '../../shared/const-styles';
 import { ICONS } from '../../shared/const-icons';
 
@@ -24,13 +23,13 @@ interface Language {
 
 @Component({
   selector: 'app-skills',
-  imports: [CvDownloader, TranslatePipe, CardModule, DividerModule, TagModule, Timeline],
+  imports: [TranslatePipe, TrailTimeline, PageHero, Reveal, Ridge],
   templateUrl: './skills.html',
   styleUrl: './skills.scss',
 })
 export class Skills {
 
-  education = [
+  education: TrailItem[] = [
     {
         status: EDUCATION.TD2,
         startMonth: MONTHS.OCT,
@@ -105,7 +104,7 @@ export class Skills {
     }
   ];
 
-  cursos = [
+  cursos: TrailItem[] = [
     {
         status: COURSE.WFR,
         startMonth: MONTHS.NOV,
@@ -236,6 +235,10 @@ export class Skills {
       icon: ''
     }*/
   ];
+
+  levelPercent: Record<string, number> = {
+    A1: 20, A2: 35, B1: 50, B2: 68, C1: 85, C2: 95, N: 100
+  };
 
   languages: Language[] = [
     {

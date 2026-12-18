@@ -1,0 +1,17 @@
+.social {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: white;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.social:hover {
+  background: var(--color-secondary);
+  transform: translateY(-2px);
+}

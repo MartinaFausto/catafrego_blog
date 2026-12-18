@@ -1,55 +1,71 @@
-<footer class="bg-primary text-white py-6">
+<footer class="bg-[#16263a] text-white">
 
-    <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 pt-16 pb-10 grid gap-12 md:grid-cols-[1.6fr_1fr] md:items-center">
 
-        <span class="text-sm">
-            © {{ currentYear }} Martina Fausto
-        </span>
-
-        <div class="flex items-center gap-4">
-
-        <a
-            href="https://out.ac/muXvg"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="flex items-center gap-2 hover:text-secondary transition-colors"
-        >
+        <!-- Catalina: foto, nome e presentazione -->
+        <div class="flex flex-col sm:flex-row sm:items-center gap-6">
             <img
-                src="assets/imgs/outdooractive.png"
-                alt="Outdooractive"
-                class="w-8 h-8 rounded-full"
-            />
-        </a>
-
-        
-        <a
-            href="https://instagram.com/catafrego"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="flex items-center gap-2 hover:text-secondary transition-colors"
-        >
-            <img
-                src="assets/imgs/ig.png"
-                alt="IG"
-                class="w-8 h-8 rounded-full"
-            />
-        </a>
-
-<a
-            href="https://wa.me/393758756265"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="flex items-center gap-2 hover:text-secondary transition-colors"
-        >
-            <img
-                src="assets/imgs/whatsapp.png"
-                alt="Whatsapp"
-                class="w-8 h-8 rounded-full"
-            />
-        </a>
-
+                src="assets/imgs/perfil.webp"
+                alt="Catalina Fregonese"
+                loading="lazy"
+                class="w-28 h-28 md:w-32 md:h-32 shrink-0 rounded-full object-cover object-[50%_60%]
+                       ring-4 ring-white/10 shadow-[0_20px_40px_-20px_rgba(0,0,0,0.8)]">
+            <div>
+                <a routerLink="/" class="inline-flex items-center gap-3">
+                    <span class="w-9 h-9 rounded-full overflow-hidden bg-white ring-2 ring-white/20">
+                        <img src="assets/imgs/logot.webp" alt="Logo Catalina Fregonese" class="w-full h-full object-cover">
+                    </span>
+                    <span class="font-display text-2xl font-semibold">Catalina Fregonese</span>
+                </a>
+                <p class="mt-1 text-sm text-[#F2B48F]!">{{ 'DEFINITION' | translate }}</p>
+                <p class="mt-4 text-sm leading-relaxed text-white/65! max-w-md">
+                    {{ 'FOOTER.ABOUT' | translate }}
+                </p>
+            </div>
         </div>
 
+        <!-- Contatti -->
+        <div>
+            <h3 class="text-xs font-semibold uppercase tracking-[0.2em] text-[#F2B48F] font-sans!">
+                {{ 'PAGES.CONTACTS' | translate }}
+            </h3>
+            <ul class="mt-5 space-y-3 text-sm">
+                <li>
+                    <a href="mailto:catafrego94@gmail.com" class="inline-flex items-center gap-2.5 text-white/75 hover:text-white transition-colors">
+                        <i class="pi pi-envelope"></i> catafrego94&#64;gmail.com
+                    </a>
+                </li>
+                <li>
+                    <a href="https://wa.me/393758756265" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 text-white/75 hover:text-white transition-colors">
+                        <i class="pi pi-whatsapp"></i> +39 375 875 6265
+                    </a>
+                </li>
+            </ul>
+
+            <div class="mt-6 flex items-center gap-3">
+                <a href="https://instagram.com/catafrego" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social">
+                    <i class="pi pi-instagram"></i>
+                </a>
+                <a href="https://wa.me/393758756265" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="social">
+                    <i class="pi pi-whatsapp"></i>
+                </a>
+                <a href="https://out.ac/muXvg" target="_blank" rel="noopener noreferrer" aria-label="Outdooractive" class="social">
+                    <!-- Logo Outdooractive: la "O" spessa e squadrata -->
+                    <svg viewBox="0 0 24 24" class="w-[1.05rem] h-[1.05rem]" fill="currentColor" fill-rule="evenodd" aria-hidden="true">
+                        <path d="M12 3.2c4.6 0 7.4 2.6 7.4 8.8s-2.8 8.8-7.4 8.8S4.6 18.2 4.6 12 7.4 3.2 12 3.2zm0 4.1c-1.6 0-2.6 1-2.6 4.7s1 4.7 2.6 4.7 2.6-1 2.6-4.7-1-4.7-2.6-4.7z"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="border-t border-white/10">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 py-6 flex flex-col md:flex-row gap-3 md:items-center md:justify-between text-xs text-white/50">
+            <span>© {{ currentYear }} Catalina Fregonese · {{ 'FOOTER.RIGHTS' | translate }}</span>
+            <span>{{ 'FOOTER.TAGLINE' | translate }}</span>
+            <span>Web design: Martina Fausto</span>
+        </div>
     </div>
 
 </footer>

@@ -38,12 +38,12 @@
     </ng-template>
     <ng-template #content let-event>
 
-        <div class="p-5 rounded-xl bg-surface-0 dark:bg-surface-800 border border-accent shadow-sm mb-4 text-left">
+        <div class="p-5 rounded-2xl bg-white border border-black/5 shadow-[0_18px_40px_-30px_rgba(39,60,83,0.7)] mb-4 text-left overflow-hidden">
 
 
             <!-- Header desktop: solo status -->
             <div 
-                [class]="'flex @max-[480px]:hidden -mx-5 -mt-5 mb-4 px-5 py-3 rounded-t-xl items-center gap-3 text-white font-bold ' + event.color">
+                [class]="'flex @max-[480px]:hidden -mx-5 -mt-5 mb-4 px-5 py-3.5 items-center gap-3 text-white font-bold ' + event.color">
 
                 @if (event.user) {
                     <p-avatar
@@ -61,7 +61,7 @@
 
             <!-- Header mobile: status + date + location -->
             <div 
-                [class]="'hidden @max-[480px]:flex flex-col gap-1 -mx-5 -mt-5 mb-4 px-5 py-3 rounded-t-xl text-white ' + event.color">
+                [class]="'hidden @max-[480px]:flex flex-col gap-1 -mx-5 -mt-5 mb-4 px-5 py-3.5 text-white ' + event.color">
 
                 <span class="font-bold">
                     {{ event.status | translate }}
