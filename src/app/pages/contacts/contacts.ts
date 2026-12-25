@@ -32,6 +32,13 @@ export class Contacts {
         icon: 'assets/icons/instagram.svg',
         link: 'https://instagram.com/catafrego',
         cta: 'CONTACTS_PAGE.CTA_INSTAGRAM'
+    },
+    {
+        name: 'LinkedIn',
+        value: 'Catalina Fregonese',
+        icon: 'assets/icons/linkedin.svg',
+        link: 'https://www.linkedin.com/in/catalinafregonese/',
+        cta: 'CONTACTS_PAGE.CTA_LINKEDIN'
     }
 ];
 
