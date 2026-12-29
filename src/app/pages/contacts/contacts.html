@@ -5,10 +5,10 @@
 </app-page-hero>
 
 <section class="topo-bg pt-10 pb-24 md:pb-32">
-    <div class="max-w-5xl mx-auto px-5 sm:px-8 grid md:grid-cols-[0.85fr_1.15fr] gap-8 md:gap-12 items-start">
+    <div class="max-w-5xl mx-auto px-5 sm:px-8 grid lg:grid-cols-[0.75fr_1.25fr] gap-6 lg:gap-8">
 
         <!-- Chi risponde -->
-        <div class="profile-card" appReveal="left">
+        <div class="profile-card justify-center" appReveal="left">
             <span class="block w-40 h-52 rounded-[1.75rem] overflow-hidden ring-4 ring-white shadow-xl">
                 <img src="assets/imgs/catalina-ritratto.webp" alt="Catalina Fregonese"
                      class="w-full h-full object-cover object-[50%_20%]">
@@ -16,24 +16,24 @@
             <p class="mt-5 font-display text-2xl font-semibold text-accent!">Catalina Fregonese</p>
             <p class="mt-1 text-sm text-accent/70!">{{ 'DEFINITION' | translate }}</p>
 
-            <p class="mt-6 inline-flex items-center gap-2 text-sm text-accent/70!">
-                <i class="pi pi-clock text-secondary"></i>
+            <p class="mt-6 text-sm text-accent/70! text-balance">
+                <i class="pi pi-clock text-secondary text-sm mr-1 align-[-0.1em]"></i>
                 {{ 'CONTACTS_PAGE.RESPONSE' | translate }}
             </p>
         </div>
 
-        <!-- Canali -->
-        <ul class="flex flex-col gap-4">
+        <!-- Canali: elenco compatto su telefono, griglia 2x2 alta quanto la scheda da tablet in su -->
+        <ul class="grid sm:grid-cols-2 gap-3 sm:gap-6 lg:gap-8">
             @for (contact of contacts; track contact.name; let i = $index) {
                 <li appReveal="right" [revealDelay]="i * 120">
                     <a [href]="contact.link" target="_blank" rel="noopener noreferrer" class="contact-card group">
                         <span class="contact-icon">
                             <img [src]="contact.icon" [alt]="contact.name" class="w-6 h-6 invert">
                         </span>
-                        <span class="flex-1 min-w-0">
-                            <span class="block text-xs font-semibold uppercase tracking-[0.2em] text-accent/55">{{ contact.name }}</span>
-                            <span class="block mt-1 text-lg font-semibold text-accent break-all">{{ contact.value }}</span>
-                            <span class="mt-1 inline-flex items-center gap-2 text-sm font-semibold text-secondary">
+                        <span class="contact-text">
+                            <span class="block text-xs font-semibold uppercase tracking-[0.2em] text-accent/70">{{ contact.name }}</span>
+                            <span class="block mt-1 font-semibold text-accent wrap-anywhere">{{ contact.value }}</span>
+                            <span class="contact-cta">
                                 {{ contact.cta | translate }}
                                 <i class="pi pi-arrow-right text-xs transition-transform group-hover:translate-x-1"></i>
                             </span>

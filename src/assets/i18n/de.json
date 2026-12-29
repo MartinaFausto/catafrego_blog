@@ -5,7 +5,7 @@
     "DOCUMENTS": "Dokumente",
     "ACADEMIC": "Ausbildung",
     "QUALIFICATIONS": "Qualifikationen",
-    "DEFINITION": "ISIA-Skilehrerin & Wanderführerin (TD2)",
+    "DEFINITION": "Skilehrerin & Wanderführerin",
     "DRIVING_LICENCE": {
         "TITLE": "Führerschein",
         "LICENCE": "Europäische Klasse B"
@@ -55,7 +55,7 @@
         "PLACE": "Jeder Ort hinterlässt Spuren",
         "PLACE_SUBTITLE": "Die auf der Karte hervorgehobenen Länder repräsentieren die Orte, an denen ich arbeiten und wachsen durfte. Jedes dieser Länder hat dazu beigetragen, neue Fähigkeiten, eine höhere Anpassungsfähigkeit und eine internationalere Perspektive auf meinen beruflichen Weg zu entwickeln.",
         "MY_STORY": "Meine Geschichte",
-        "MY_STORY_SUBTITLE": "Meine Geschichte beginnt in Bariloche im Herzen des argentinischen Patagoniens – ein Ort, an dem Berge, Natur und Sport zum Alltag gehören. Das Aufwachsen zwischen patagonischen Seen und Gipfeln hat meinen Weg von Anfang an geprägt und eine Leidenschaft aus der Kindheit in meinen Beruf verwandelt. Im Laufe der Jahre habe ich meine Erfahrung weltweit eingebracht — von der Schweiz bis nach Japan, über Andorra, Frankreich und Italien. Heute bin ich Skilehrerin (ISIA-Marke) und Wanderführerin (TD2). Mein Ziel? Menschen zu helfen, die Berge sicher zu erleben – sei es bei den ersten Schritten auf Skiern, beim Erkunden alpiner Pfade oder einfach beim Lernen, die Natur zu respektieren und ihr zuzuhören.",
+        "MY_STORY_SUBTITLE": "Meine Geschichte beginnt in Bariloche im Herzen des argentinischen Patagoniens – ein Ort, an dem Berge, Natur und Sport zum Alltag gehören. Das Aufwachsen zwischen patagonischen Seen und Gipfeln hat meinen Weg von Anfang an geprägt und eine Leidenschaft aus der Kindheit in meinen Beruf verwandelt. Im Laufe der Jahre habe ich meine Erfahrung weltweit eingebracht — von der Schweiz bis nach Japan, über Andorra, Frankreich und Italien. Heute bin ich Skilehrerin und Wanderführerin. Mein Ziel? Menschen zu helfen, die Berge sicher zu erleben – sei es bei den ersten Schritten auf Skiern, beim Erkunden alpiner Pfade oder einfach beim Lernen, die Natur zu respektieren und ihr zuzuhören.",
         "INTRO_EYEBROW": "Über mich",
         "PLACE_EYEBROW": "Internationale Erfahrung",
         "STORY_EYEBROW": "Von Patagonien in die Alpen",
@@ -77,6 +77,7 @@
         "JP": "Japan",
         "NISEKO": "Niseko",
         "CH": "Schweiz",
+        "ST_MORITZ": "St. Moritz",
         "VERBIER": "Verbier",
         "AD": "Andorra",
         "GRANDVALIRA": "Grandvalira",
@@ -124,6 +125,7 @@
         "HR": "Personalmanagement und Human Resources",
         "RECEPTION": "Kundenservice und Empfang",
         "CLIMBING": "Kletterlehrerin für Erwachsene und Kinder",
+        "GROUP_CLASSES": "Gruppenunterricht",
         "PRIV_CLASSES": "Privatunterricht für Kinder und Erwachsene aller Könnerstufen",
         "U10_U12": "Koordinatorin und Trainerin für die Kategorien U10-U12",
         "U8_U16": "Koordinatorin und Konditionstrainerin für die Kategorien U8-U16",
@@ -164,8 +166,8 @@
     "SEO": {
         "KEYWORDS": "Skilehrerin, Skiunterricht, Privatstunden Ski, Skikurs für Kinder, Skischule, Wanderführerin, Bergwanderführerin, geführte Wanderungen, Trekking, Outdoor-Pädagogik, Sommercamps, ISIA, TD2, Wilderness First Responder, Andorra, Pyrenäen, Alpen, Verbier, Patagonien",
         "HOME": {
-            "TITLE": "Catalina Fregonese | ISIA-Skilehrerin & Bergwanderführerin",
-            "DESCRIPTION": "ISIA-Skilehrerin und Bergwanderführerin TD2: Skiunterricht, Nachwuchstraining, Wandern und Outdoor-Pädagogik. Über 14 Jahre in Alpen, Pyrenäen, Patagonien und Japan. Verfügbar für neue Saisons."
+            "TITLE": "Catalina Fregonese | Skilehrerin & Bergwanderführerin",
+            "DESCRIPTION": "Skilehrerin und Bergwanderführerin: Skiunterricht, Nachwuchstraining, Wandern und Outdoor-Pädagogik. Über 14 Jahre in Alpen, Pyrenäen, Patagonien und Japan. Verfügbar für neue Saisons."
         },
         "WORK_EXPERIENCE": {
             "TITLE": "Berufserfahrung | Skilehrerin & Outdoor-Guide – Catalina Fregonese",
@@ -188,7 +190,7 @@
     "HERO": {
         "TITLE": "Die Berge sind mein Beruf,",
         "TITLE_HIGHLIGHT": "und mein Zuhause.",
-        "SUBTITLE": "Ich bin Catalina, ISIA-Skilehrerin und Bergwanderführerin. Seit über 14 Jahren begleite ich Kinder, Jugendliche und Erwachsene im Schnee und auf Wegen auf drei Kontinenten.",
+        "SUBTITLE": "Ich bin Catalina, Skilehrerin und Bergwanderführerin. Seit über 14 Jahren begleite ich Kinder, Jugendliche und Erwachsene im Schnee und auf Wegen auf drei Kontinenten.",
         "IMG_ALT": "Alpenlandschaft im Gran Paradiso mit See und Lärchen",
         "IMG_ALT_AUTUMN": "Herbstliche Lärchen, die sich in einem Bergsee spiegeln",
         "SCENE_WINTER": "Winter",
@@ -209,7 +211,7 @@
         "TREK": {
             "TAG": "Auf den Wegen",
             "TITLE": "Führen von Wanderungen",
-            "TEXT": "Bergwanderführerin TD2: Tageswanderungen und mehrtägige Trekkings, von der Routenplanung bis zur Gruppenführung.",
+            "TEXT": "Bergwanderführerin: Tageswanderungen und mehrtägige Trekkings, von der Routenplanung bis zur Gruppenführung.",
             "P1": "Routenplanung und Risikomanagement",
             "P2": "Orientierung, Kartenlesen und Geländekunde",
             "P3": "Internationale Gruppen von Jugendlichen und Erwachsenen"
@@ -281,7 +283,7 @@
         "CTA_LINKEDIN": "Berufsprofil ansehen"
     },
     "FOOTER": {
-        "ABOUT": "ISIA-Skilehrerin und Bergwanderführerin TD2. Über 14 Jahre im Schnee und auf Wegen in Alpen, Pyrenäen, Patagonien und Japan.",
+        "ABOUT": "Skilehrerin und Bergwanderführerin. Über 14 Jahre im Schnee und auf Wegen in Alpen, Pyrenäen, Patagonien und Japan.",
         "RIGHTS": "Alle Rechte vorbehalten",
         "TAGLINE": "Ski · Wandern · Outdoor-Pädagogik"
     },

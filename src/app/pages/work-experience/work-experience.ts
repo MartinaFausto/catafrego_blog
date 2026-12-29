@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { TrailTimeline, TrailItem, byDateAscending } from '../../components/trail-timeline/trail-timeline';
+import { TrailTimeline, TrailItem, byMostRecent } from '../../components/trail-timeline/trail-timeline';
 import { PageHero } from '../../components/page-hero/page-hero';
 import { TranslatePipe } from '@ngx-translate/core';
 import { Reveal } from '../../shared/motion/reveal';
@@ -15,8 +15,26 @@ import { COLOR } from '../../shared/const-styles';
 })
 export class WorkExperience {
 
-  /** Esperienze internazionali, dalla più vecchia alla più recente. */
-  events: TrailItem[] = byDateAscending([
+  /** Esperienze internazionali, dalla più recente alla più vecchia. */
+  events: TrailItem[] = byMostRecent([
+        {
+            status: WORK.SKI,
+            startMonth: MONTHS.DEC,
+            startYear: 2026,
+            endMonth: MONTHS.FEB,
+            endYear: 2027,
+            city: LOCATION.ST_MORITZ,
+            nation: LOCATION.CH,
+            icon: ICONS.SKI,
+            color: COLOR.ACCENT,
+            sites: [
+                {
+                    name: 'The Red Legends',
+                    url: 'https://www.skischool.ch/'
+                }
+            ],
+            details: [WORK_DETAILS.PRIV_CLASSES, WORK_DETAILS.GROUP_CLASSES]
+        },
         {
             status: WORK.GUIDE,
             startMonth: MONTHS.JUL,

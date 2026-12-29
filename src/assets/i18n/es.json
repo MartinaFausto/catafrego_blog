@@ -5,7 +5,7 @@
     "DOCUMENTS": "Documentos",
     "ACADEMIC": "Formación",
     "QUALIFICATIONS": "Titulaciones",
-    "DEFINITION": "Instructora de Esquí ISIA y Guía de Media Montaña TD2",
+    "DEFINITION": "Instructora de Esquí y Guía de Media Montaña",
     "DRIVING_LICENCE": {
         "TITLE": "Permiso de conducir",
         "LICENCE": "Categoría B Europea"
@@ -55,7 +55,7 @@
         "PLACE": "Cada lugar deja una huella",
         "PLACE_SUBTITLE": "Los países destacados en el mapa representan los lugares donde he tenido la oportunidad de trabajar y crecer. Cada uno de ellos ha contribuido a desarrollar nuevas competencias, una mayor capacidad de adaptación y una visión más internacional de mi trayectoria profesional.",
         "MY_STORY": "Mi historia",
-        "MY_STORY_SUBTITLE": "Mi historia comienza en Bariloche, en el corazón de la Patagonia argentina, un lugar donde la montaña, la naturaleza y el deporte forman parte del día a día. Crecer entre lagos y cumbres patagónicas marcó mi camino desde el principio, transformando una pasión de la infancia en mi profesión. A lo largo de los años he llevado mi experiencia por todo el mundo: desde Suiza hasta Japón, pasando por Andorra, Francia e Italia. Hoy soy Instructora de Esquí (ISIA Card) y Guía de Media Montaña (TD2). ¿Mi objetivo? Ayudar a las personas a disfrutar de la montaña con seguridad, ya sea dando sus primeros pasos sobre los esquís, explorando senderos alpinos o simplemente aprendiendo a respetar y escuchar la naturaleza.",
+        "MY_STORY_SUBTITLE": "Mi historia comienza en Bariloche, en el corazón de la Patagonia argentina, un lugar donde la montaña, la naturaleza y el deporte forman parte del día a día. Crecer entre lagos y cumbres patagónicas marcó mi camino desde el principio, transformando una pasión de la infancia en mi profesión. A lo largo de los años he llevado mi experiencia por todo el mundo: desde Suiza hasta Japón, pasando por Andorra, Francia e Italia. Hoy soy Instructora de Esquí y Guía de Media Montaña. ¿Mi objetivo? Ayudar a las personas a disfrutar de la montaña con seguridad, ya sea dando sus primeros pasos sobre los esquís, explorando senderos alpinos o simplemente aprendiendo a respetar y escuchar la naturaleza.",
         "INTRO_EYEBROW": "Quién soy",
         "PLACE_EYEBROW": "Experiencia internacional",
         "STORY_EYEBROW": "De la Patagonia a los Alpes",
@@ -77,6 +77,7 @@
         "JP": "Japón",
         "NISEKO": "Niseko",
         "CH": "Suiza",
+        "ST_MORITZ": "St. Moritz",
         "VERBIER": "Verbier",
         "AD": "Andorra",
         "GRANDVALIRA": "Grandvalira",
@@ -124,6 +125,7 @@
         "HR": "Gestión de personal y recursos humanos",
         "RECEPTION": "Atención al cliente y recepción",
         "CLIMBING": "Instructora de escalada para adultos y niños",
+        "GROUP_CLASSES": "Instructora de clases grupales",
         "PRIV_CLASSES": "Instructora de clases particulares para niños y adultos de todos los niveles",
         "U10_U12": "Coordinadora e instructora de grupos categorías U10-U12",
         "U8_U16": "Coordinadora y entrenadora para la preparación física de grupos categorías U8-U16",
@@ -164,8 +166,8 @@
     "SEO": {
         "KEYWORDS": "instructora de esquí, profesora de esquí, clases de esquí privadas, esquí para niños, escuela de esquí, guía de media montaña, técnica deportiva en media montaña, guía de trekking, excursiones guiadas, senderismo, educación outdoor, campamentos de verano, ISIA, TD2, Wilderness First Responder, Andorra, Pirineos, Alpes, Bariloche, Patagonia",
         "HOME": {
-            "TITLE": "Catalina Fregonese | Instructora de Esquí ISIA y Guía de Media Montaña",
-            "DESCRIPTION": "Instructora de esquí ISIA y Guía de Media Montaña TD2: enseñanza de esquí, entrenamiento infantil, trekking y educación outdoor. Más de 14 años entre Alpes, Pirineos, Patagonia y Japón. Disponible para nuevas temporadas."
+            "TITLE": "Catalina Fregonese | Instructora de Esquí y Guía de Media Montaña",
+            "DESCRIPTION": "Instructora de esquí y Guía de Media Montaña: enseñanza de esquí, entrenamiento infantil, trekking y educación outdoor. Más de 14 años entre Alpes, Pirineos, Patagonia y Japón. Disponible para nuevas temporadas."
         },
         "WORK_EXPERIENCE": {
             "TITLE": "Experiencia laboral | Instructora de esquí y guía outdoor – Catalina Fregonese",
@@ -188,7 +190,7 @@
     "HERO": {
         "TITLE": "La montaña es mi trabajo,",
         "TITLE_HIGHLIGHT": "y mi casa.",
-        "SUBTITLE": "Soy Catalina, instructora de esquí ISIA y Guía de Media Montaña. Desde hace más de 14 años acompaño a niños, jóvenes y adultos en la nieve y los senderos de tres continentes.",
+        "SUBTITLE": "Soy Catalina, instructora de esquí y Guía de Media Montaña. Desde hace más de 14 años acompaño a niños, jóvenes y adultos en la nieve y los senderos de tres continentes.",
         "IMG_ALT": "Paisaje alpino del Gran Paradiso con lago y alerces",
         "IMG_ALT_AUTUMN": "Alerces otoñales reflejados en un lago de montaña",
         "SCENE_WINTER": "Invierno",
@@ -209,7 +211,7 @@
         "TREK": {
             "TAG": "En los senderos",
             "TITLE": "Conducción de trekking",
-            "TEXT": "Guía de Media Montaña TD2: excursiones de un día y trekking de varios días, de la planificación de la ruta a la gestión del grupo.",
+            "TEXT": "Guía de Media Montaña: excursiones de un día y trekking de varios días, de la planificación de la ruta a la gestión del grupo.",
             "P1": "Planificación de rutas y gestión del riesgo",
             "P2": "Orientación, cartografía y lectura del terreno",
             "P3": "Grupos internacionales de jóvenes y adultos"
@@ -281,7 +283,7 @@
         "CTA_LINKEDIN": "Ver perfil profesional"
     },
     "FOOTER": {
-        "ABOUT": "Instructora de esquí ISIA y Guía de Media Montaña TD2. Más de 14 años en la nieve y los senderos entre Alpes, Pirineos, Patagonia y Japón.",
+        "ABOUT": "Instructora de esquí y Guía de Media Montaña. Más de 14 años en la nieve y los senderos entre Alpes, Pirineos, Patagonia y Japón.",
         "RIGHTS": "Todos los derechos reservados",
         "TAGLINE": "Esquí · Trekking · Educación outdoor"
     },

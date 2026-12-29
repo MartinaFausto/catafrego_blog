@@ -4,7 +4,7 @@
     ridgeColor="#EEF3F7">
 </app-page-hero>
 
-<!-- Certificazioni -->
+<!-- Competenze e formazione -->
 <section class="relative topo-bg-cool pt-10 pb-24 md:pb-28 overflow-hidden">
 
     <span class="pointer-events-none select-none absolute top-24 left-1/2 -translate-x-1/2 font-display font-semibold
@@ -28,12 +28,11 @@
         </div>
 
         <div class="text-center max-w-2xl mx-auto mt-24 mb-16" appReveal="up">
-            <span class="eyebrow">{{ 'SKILLS_PAGE.CERT_EYEBROW' | translate }}</span>
-            <h2 class="section-title mt-4">{{ 'QUALIFICATIONS' | translate }}</h2>
-            <p class="section-lead mt-5">{{ 'SKILLS_PAGE.CERT_TEXT' | translate }}</p>
+            <span class="eyebrow">{{ 'SKILLS_PAGE.EDU_EYEBROW' | translate }}</span>
+            <h2 class="section-title mt-4">{{ 'ACADEMIC' | translate }}</h2>
         </div>
 
-        <app-trail-timeline [items]="cursos" theme="light"></app-trail-timeline>
+        <app-trail-timeline [items]="education" theme="light"></app-trail-timeline>
     </div>
 </section>
 
@@ -42,14 +41,15 @@
     <app-ridge class="h-[80px] md:h-[130px] [&_svg]:h-full" color="#F6F2EA"></app-ridge>
 </div>
 
-<!-- Formazione -->
+<!-- Qualifiche e certificazioni -->
 <section class="topo-bg pt-12 pb-20 md:pb-24">
     <div class="max-w-6xl mx-auto px-5 sm:px-8">
         <div class="text-center max-w-2xl mx-auto mb-16" appReveal="up">
-            <span class="eyebrow">{{ 'SKILLS_PAGE.EDU_EYEBROW' | translate }}</span>
-            <h2 class="section-title mt-4">{{ 'ACADEMIC' | translate }}</h2>
+            <span class="eyebrow">{{ 'SKILLS_PAGE.CERT_EYEBROW' | translate }}</span>
+            <h2 class="section-title mt-4">{{ 'QUALIFICATIONS' | translate }}</h2>
+            <p class="section-lead mt-5">{{ 'SKILLS_PAGE.CERT_TEXT' | translate }}</p>
         </div>
-        <app-trail-timeline [items]="education" theme="light"></app-trail-timeline>
+        <app-trail-timeline [items]="cursos" theme="light"></app-trail-timeline>
     </div>
 </section>
 

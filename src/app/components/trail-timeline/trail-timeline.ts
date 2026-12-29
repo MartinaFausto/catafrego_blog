@@ -22,10 +22,10 @@ export interface TrailItem {
 
 const MONTH_ORDER = Object.keys(MONTHS);
 
-/** Ordina le tappe per data d'inizio, dalla più vecchia alla più recente. */
-export function byDateAscending(items: TrailItem[]): TrailItem[] {
+/** Ordina le tappe per data d'inizio, dalla più recente alla più vecchia. */
+export function byMostRecent(items: TrailItem[]): TrailItem[] {
   return [...items].sort((a, b) =>
-    a.startYear - b.startYear || MONTH_ORDER.indexOf(a.startMonth) - MONTH_ORDER.indexOf(b.startMonth));
+    b.startYear - a.startYear || MONTH_ORDER.indexOf(b.startMonth) - MONTH_ORDER.indexOf(a.startMonth));
 }
 
 /** Cosa fa l'omino sul sentiero. */

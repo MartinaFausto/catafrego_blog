@@ -5,7 +5,7 @@
     "DOCUMENTS": "Documents",
     "ACADEMIC": "Formation",
     "QUALIFICATIONS": "Qualifications",
-    "DEFINITION": "Monitrice de Ski ISIA & Accompagnatrice en Moyenne Montagne TD2",
+    "DEFINITION": "Monitrice de Ski & Accompagnatrice en Moyenne Montagne",
     "DRIVING_LICENCE": {
         "TITLE": "Permis de conduire",
         "LICENCE": "Catégorie B Européenne"
@@ -55,7 +55,7 @@
         "PLACE": "Chaque endroit laisse une empreinte",
         "PLACE_SUBTITLE": "Les pays mis en évidence sur la carte représentent les lieux où j'ai eu l'opportunité de travailler et d'évoluer. Chacun d'entre eux a contribué à développer de nouvelles compétences, une plus grande capacité d'adaptation et une vision plus internationale de mon parcours professionnel.",
         "MY_STORY": "Mon histoire",
-        "MY_STORY_SUBTITLE": "Mon histoire commence à Bariloche, au cœur de la Patagonie argentine, un endroit où la montagne, la nature et le sport font partie du quotidien. Grandir entre les lacs et les sommets patagoniens a très tôt tracé ma voie, transformant une passion d'enfance en ma profession. Au fil des ans, j'ai apporté mon expérience à travers le monde — de la Suisse au Japon, en passant par Andorre, la France et l'Italie. Aujourd'hui, je suis Monitrice de Ski (Tampoin ISIA) et Accompagnatrice en Moyenne Montagne (TD2). Mon objectif ? Aider les gens à vivre la montagne en toute sécurité, que ce soit pour faire leurs premiers pas à ski, explorer des sentiers alpins ou simplement apprendre à respecter et écouter la nature.",
+        "MY_STORY_SUBTITLE": "Mon histoire commence à Bariloche, au cœur de la Patagonie argentine, un endroit où la montagne, la nature et le sport font partie du quotidien. Grandir entre les lacs et les sommets patagoniens a très tôt tracé ma voie, transformant une passion d'enfance en ma profession. Au fil des ans, j'ai apporté mon expérience à travers le monde — de la Suisse au Japon, en passant par Andorre, la France et l'Italie. Aujourd'hui, je suis Monitrice de Ski et Accompagnatrice en Moyenne Montagne. Mon objectif ? Aider les gens à vivre la montagne en toute sécurité, que ce soit pour faire leurs premiers pas à ski, explorer des sentiers alpins ou simplement apprendre à respecter et écouter la nature.",
         "INTRO_EYEBROW": "Qui suis-je",
         "PLACE_EYEBROW": "Expérience internationale",
         "STORY_EYEBROW": "De la Patagonie aux Alpes",
@@ -77,6 +77,7 @@
         "JP": "Japon",
         "NISEKO": "Niseko",
         "CH": "Suisse",
+        "ST_MORITZ": "St. Moritz",
         "VERBIER": "Verbier",
         "AD": "Andorre",
         "GRANDVALIRA": "Grandvalira",
@@ -124,6 +125,7 @@
         "HR": "Gestion du personnel et ressources humaines",
         "RECEPTION": "Service client et accueil",
         "CLIMBING": "Monitrice d'escalade pour adultes et enfants",
+        "GROUP_CLASSES": "Monitrice de cours collectifs",
         "PRIV_CLASSES": "Monitrice de cours particuliers pour enfants et adultes de tous niveaux",
         "U10_U12": "Coordinatrice et monitrice de groupes catégories U10-U12",
         "U8_U16": "Coordinatrice et entraîneuse pour la préparation physique de groupes catégories U8-U16",
@@ -164,8 +166,8 @@
     "SEO": {
         "KEYWORDS": "monitrice de ski, cours de ski privés, cours de ski enfants, école de ski, accompagnatrice en moyenne montagne, guide de randonnée, randonnées guidées, trekking, éducation outdoor, colonies de vacances, ISIA, TD2, Wilderness First Responder, Andorre, Pyrénées, Alpes, Verbier, Annecy, Patagonie",
         "HOME": {
-            "TITLE": "Catalina Fregonese | Monitrice de ski ISIA & Accompagnatrice en montagne",
-            "DESCRIPTION": "Monitrice de ski ISIA et accompagnatrice en moyenne montagne TD2 : enseignement du ski, entraînement des jeunes, randonnée et éducation outdoor. Plus de 14 ans entre Alpes, Pyrénées, Patagonie et Japon. Disponible pour de nouvelles saisons."
+            "TITLE": "Catalina Fregonese | Monitrice de ski & Accompagnatrice en montagne",
+            "DESCRIPTION": "Monitrice de ski et accompagnatrice en moyenne montagne : enseignement du ski, entraînement des jeunes, randonnée et éducation outdoor. Plus de 14 ans entre Alpes, Pyrénées, Patagonie et Japon. Disponible pour de nouvelles saisons."
         },
         "WORK_EXPERIENCE": {
             "TITLE": "Expériences | Monitrice de ski et guide outdoor – Catalina Fregonese",
@@ -188,7 +190,7 @@
     "HERO": {
         "TITLE": "La montagne est mon métier,",
         "TITLE_HIGHLIGHT": "et ma maison.",
-        "SUBTITLE": "Je suis Catalina, monitrice de ski ISIA et accompagnatrice en moyenne montagne. Depuis plus de 14 ans, j'accompagne enfants, ados et adultes sur la neige et les sentiers de trois continents.",
+        "SUBTITLE": "Je suis Catalina, monitrice de ski et accompagnatrice en moyenne montagne. Depuis plus de 14 ans, j'accompagne enfants, ados et adultes sur la neige et les sentiers de trois continents.",
         "IMG_ALT": "Paysage alpin du Grand Paradis avec lac et mélèzes",
         "IMG_ALT_AUTUMN": "Mélèzes d'automne se reflétant dans un lac de montagne",
         "SCENE_WINTER": "Hiver",
@@ -209,7 +211,7 @@
         "TREK": {
             "TAG": "Sur les sentiers",
             "TITLE": "Encadrement de randonnées",
-            "TEXT": "Accompagnatrice en moyenne montagne TD2 : randonnées à la journée et treks de plusieurs jours, de la préparation de l'itinéraire à la gestion du groupe.",
+            "TEXT": "Accompagnatrice en moyenne montagne : randonnées à la journée et treks de plusieurs jours, de la préparation de l'itinéraire à la gestion du groupe.",
             "P1": "Préparation d'itinéraires et gestion du risque",
             "P2": "Orientation, cartographie et lecture du terrain",
             "P3": "Groupes internationaux d'ados et d'adultes"
@@ -281,7 +283,7 @@
         "CTA_LINKEDIN": "Voir le profil professionnel"
     },
     "FOOTER": {
-        "ABOUT": "Monitrice de ski ISIA et accompagnatrice en moyenne montagne TD2. Plus de 14 ans sur la neige et les sentiers entre Alpes, Pyrénées, Patagonie et Japon.",
+        "ABOUT": "Monitrice de ski et accompagnatrice en moyenne montagne. Plus de 14 ans sur la neige et les sentiers entre Alpes, Pyrénées, Patagonie et Japon.",
         "RIGHTS": "Tous droits réservés",
         "TAGLINE": "Ski · Randonnée · Éducation outdoor"
     },

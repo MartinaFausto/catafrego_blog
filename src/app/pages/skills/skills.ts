@@ -2,7 +2,7 @@ import { Component } from '@angular/core';
 import { LANGUAGE_CODES } from '../../utils/translate-utility';
 import { TranslatePipe } from '@ngx-translate/core';
 import { COURSE, EDUCATION, LANGUAGE_LEVEL, LOCATION, MONTHS } from '../../shared/const-translation';
-import { TrailTimeline, TrailItem, byDateAscending } from '../../components/trail-timeline/trail-timeline';
+import { TrailTimeline, TrailItem, byMostRecent } from '../../components/trail-timeline/trail-timeline';
 import { Ridge } from '../../shared/motion/ridge';
 import { PageHero } from '../../components/page-hero/page-hero';
 import { Reveal } from '../../shared/motion/reveal';
@@ -29,8 +29,8 @@ interface Language {
 })
 export class Skills {
 
-  /** Formazione, dalla più vecchia alla più recente. */
-  education: TrailItem[] = byDateAscending([
+  /** Formazione, dalla più recente alla più vecchia. */
+  education: TrailItem[] = byMostRecent([
     {
         status: EDUCATION.TD2,
         startMonth: MONTHS.OCT,
@@ -105,8 +105,8 @@ export class Skills {
     }
   ]);
 
-  /** Qualifiche e certificazioni, dalla più vecchia alla più recente. */
-  cursos: TrailItem[] = byDateAscending([
+  /** Qualifiche e certificazioni, dalla più recente alla più vecchia. */
+  cursos: TrailItem[] = byMostRecent([
     {
         status: COURSE.WFR,
         startMonth: MONTHS.NOV,
@@ -170,22 +170,6 @@ export class Skills {
                 name: COURSE.ICEMP,
                 url: 'https://icempallars.net/estudi/cicle-inicial-de-grau-mitja-de-senderisme/'
             }, 
-        ],
-        details: []
-    },
-    {
-        status: COURSE.FIRST_AID_OUTDOOR,
-        startMonth: MONTHS.DEC,
-        startYear: 2023,
-        city: LOCATION.VERBIER,
-        nation: LOCATION.CH,
-        icon: ICONS.HEALTH,
-        color: COLOR.SECONDARY,
-        sites: [
-            {
-                name: COURSE.NUCO,
-                url: 'https://www.nucotraining.com/'
-            }  
         ],
         details: []
     },

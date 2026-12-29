@@ -5,7 +5,7 @@
     "DOCUMENTS": "Documents",
     "ACADEMIC": "Education",
     "QUALIFICATIONS": "Qualifications",
-    "DEFINITION": "ISIA Ski Instructor & TD2 Mountain Leader",
+    "DEFINITION": "Ski Instructor & Mountain Leader",
     "DRIVING_LICENCE": {
         "TITLE": "Driving licence",
         "LICENCE": "European Category B"
@@ -55,7 +55,7 @@
         "PLACE": "Every place leaves a mark",
         "PLACE_SUBTITLE": "The countries highlighted on the map represent the places where I had the opportunity to work and grow. Each of them contributed to developing new skills, greater adaptability, and a more international vision of my professional journey.",
         "MY_STORY": "My story",
-        "MY_STORY_SUBTITLE": "My story begins in Bariloche, in the heart of Argentine Patagonia, a place where mountains, nature, and sports are part of daily life. Growing up among Patagonian lakes and peaks shaped my path early on, turning a childhood passion into my profession. Over the years, I've brought my experience across the globe — from Switzerland to Japan, through Andorra, France, and Italy. Today, I am a Ski Instructor (ISIA Stamp) and Mountain Leader (TD2). My goal? To help people experience the mountains safely, whether taking their first steps on skis, exploring alpine trails, or simply learning to respect and listen to nature.",
+        "MY_STORY_SUBTITLE": "My story begins in Bariloche, in the heart of Argentine Patagonia, a place where mountains, nature, and sports are part of daily life. Growing up among Patagonian lakes and peaks shaped my path early on, turning a childhood passion into my profession. Over the years, I've brought my experience across the globe — from Switzerland to Japan, through Andorra, France, and Italy. Today, I am a Ski Instructor and Mountain Leader. My goal? To help people experience the mountains safely, whether taking their first steps on skis, exploring alpine trails, or simply learning to respect and listen to nature.",
         "INTRO_EYEBROW": "About me",
         "PLACE_EYEBROW": "International experience",
         "STORY_EYEBROW": "From Patagonia to the Alps",
@@ -77,6 +77,7 @@
         "JP": "Japan",
         "NISEKO": "Niseko",
         "CH": "Switzerland",
+        "ST_MORITZ": "St. Moritz",
         "VERBIER": "Verbier",
         "AD": "Andorra",
         "GRANDVALIRA": "Grandvalira",
@@ -124,6 +125,7 @@
         "HR": "Staff management and human resources",
         "RECEPTION": "Customer service and reception",
         "CLIMBING": "Climbing instructor for adults and children",
+        "GROUP_CLASSES": "Group lesson instructor",
         "PRIV_CLASSES": "Private lesson instructor for kids and adults of all levels",
         "U10_U12": "Coordinator and instructor for U10-U12 groups",
         "U8_U16": "Physical preparation coordinator and coach for U8-U16 groups",
@@ -164,8 +166,8 @@
     "SEO": {
         "KEYWORDS": "ski instructor, private ski lessons, ski lessons for kids, ski school, mountain guide, mountain leader, hiking guide, guided hikes, guided treks, outdoor education, summer camps, ISIA, TD2, Wilderness First Responder, Andorra, Pyrenees, Alps, Verbier, Patagonia",
         "HOME": {
-            "TITLE": "Catalina Fregonese | ISIA Ski Instructor & Mountain Leader",
-            "DESCRIPTION": "ISIA ski instructor and TD2 mountain leader: ski teaching, youth coaching, hiking and outdoor education. Over 14 years across the Alps, Pyrenees, Patagonia and Japan. Available for new seasons."
+            "TITLE": "Catalina Fregonese | Ski Instructor & Mountain Leader",
+            "DESCRIPTION": "Ski instructor and mountain leader: ski teaching, youth coaching, hiking and outdoor education. Over 14 years across the Alps, Pyrenees, Patagonia and Japan. Available for new seasons."
         },
         "WORK_EXPERIENCE": {
             "TITLE": "Work experience | Ski instructor & outdoor guide – Catalina Fregonese",
@@ -188,7 +190,7 @@
     "HERO": {
         "TITLE": "The mountains are my work,",
         "TITLE_HIGHLIGHT": "and my home.",
-        "SUBTITLE": "I'm Catalina, ISIA ski instructor and mountain leader. For over 14 years I've guided kids, teens and adults on snow and trails across three continents.",
+        "SUBTITLE": "I'm Catalina, ski instructor and mountain leader. For over 14 years I've guided kids, teens and adults on snow and trails across three continents.",
         "IMG_ALT": "Alpine landscape in Gran Paradiso with a lake and larch trees",
         "IMG_ALT_AUTUMN": "Autumn larches reflected in a mountain lake",
         "SCENE_WINTER": "Winter",
@@ -209,7 +211,7 @@
         "TREK": {
             "TAG": "On trails",
             "TITLE": "Leading hikes and treks",
-            "TEXT": "TD2 mountain leader: day hikes and multi-day treks, from route planning to group management.",
+            "TEXT": "Mountain leader: day hikes and multi-day treks, from route planning to group management.",
             "P1": "Route planning and risk management",
             "P2": "Navigation, map reading and terrain skills",
             "P3": "International groups of teens and adults"
@@ -281,7 +283,7 @@
         "CTA_LINKEDIN": "View professional profile"
     },
     "FOOTER": {
-        "ABOUT": "ISIA ski instructor and TD2 mountain leader. Over 14 years on snow and trails across the Alps, Pyrenees, Patagonia and Japan.",
+        "ABOUT": "Ski instructor and mountain leader. Over 14 years on snow and trails across the Alps, Pyrenees, Patagonia and Japan.",
         "RIGHTS": "All rights reserved",
         "TAGLINE": "Ski · Hiking · Outdoor education"
     },

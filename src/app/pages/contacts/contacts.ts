@@ -15,7 +15,7 @@ export class Contacts {
     {
         name: 'Email',
         value: 'catafrego94@gmail.com',
-        icon: 'assets/icons/maildotru.svg',
+        icon: 'assets/icons/mail.svg',
         link: 'mailto:catafrego94@gmail.com',
         cta: 'CONTACTS_PAGE.CTA_EMAIL'
     },
