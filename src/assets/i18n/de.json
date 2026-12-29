@@ -46,6 +46,7 @@
         "HOME": "Home",
         "WORK_EXPERIENCE": "Berufserfahrung",
         "SKILLS": "Kurse und Qualifikationen",
+        "GALLERY": "Galerie",
         "DIARY": "Fototagebuch",
         "CONTACTS": "Kontakt"
     },
@@ -164,6 +165,7 @@
         "TD1": "Wander-Technikerin – Level 1 (TD1)"
     },
     "SEO": {
+        "GALLERY": {"TITLE": "Fotogalerie | Ski, Trekking und Outdoor Education – Catalina Fregonese", "DESCRIPTION": "Fotos von Catalina Fregonese bei der Arbeit: Skilehrerin und Bergwanderführerin im Schnee, auf Wanderwegen und mit Kindern und Gruppen."},
         "KEYWORDS": "Skilehrerin, Skiunterricht, Privatstunden Ski, Skikurs für Kinder, Skischule, Wanderführerin, Bergwanderführerin, geführte Wanderungen, Trekking, Outdoor-Pädagogik, Sommercamps, ISIA, TD2, Wilderness First Responder, Andorra, Pyrenäen, Alpen, Verbier, Patagonien",
         "HOME": {
             "TITLE": "Catalina Fregonese | Skilehrerin & Bergwanderführerin",
@@ -273,6 +275,47 @@
         "EDU_EYEBROW": "Ausbildung",
         "BG_WORD": "Zertifikate",
         "CERT_TEXT": "Jeder Kurs ist ein weiterer Schritt für die Sicherheit der Menschen, die ich begleite."
+    },
+    "GALLERY": {
+        "TITLE": "Meine Arbeit aus der Nähe",
+        "SUBTITLE": "Schnee, Wege und Menschen: einige Momente aus meinen Saisons.",
+        "CLOSE": "Schließen",
+        "PREV": "Vorheriges Foto",
+        "NEXT": "Nächstes Foto",
+        "FILTERS": {
+            "ALL": "Alle",
+            "SNOW": "Schnee",
+            "TEACHING": "Unterricht",
+            "TRAILS": "Wege"
+        },
+        "PHOTOS": {
+            "MAPS": "Karte und Kompass: Orientierung lernen",
+            "BARILOCHE": "See und Vulkan, Bariloche",
+            "FRESH_SNOW": "Neuschnee im Wald",
+            "GRAN_PARADISO": "Gran Paradiso",
+            "LESSON": "Im Kreis auf der Wiese",
+            "ORDINO": "Auf Skiern in Ordino Arcalís",
+            "BACKPACKS": "Unterwegs mit dem Rucksack",
+            "RIDGE": "Wandern am Grat",
+            "SKI_TOURING": "Skitour in der Höhe",
+            "SUNSET": "Sonnenuntergang in der Höhe",
+            "MAP_LAKE": "Kartenlesen am See",
+            "LAKESIDE": "Am Seeufer entlang",
+            "FOREST": "Gemeinsam im verschneiten Wald",
+            "TENTS": "Zeltlager in den Bergen",
+            "BINOCULARS": "Natur beobachten mit dem Fernglas",
+            "VAN": "Bereit für den Schnee",
+            "KIDS": "Kleine Wanderer",
+            "GAME": "Spielerisch lernen",
+            "GROUP": "Gemeinsam auf dem Weg",
+            "PICNIC": "Brotzeitpause",
+            "SCREE": "Zum See",
+            "WOODS": "Auf dem Waldweg",
+            "SLEEPING_BAG": "Eine Nacht unter den Sternen",
+            "VALLEY": "Ein Tal zum Entdecken",
+            "LINE": "In einer Reihe über die Weiden",
+            "ROAD": "Schritt für Schritt"
+        }
     },
     "CONTACTS_PAGE": {
         "IMG_ALT": "Bergpfad durch den Wald",

@@ -46,6 +46,7 @@
         "HOME": "Accueil",
         "WORK_EXPERIENCE": "Expériences professionnelles",
         "SKILLS": "Formations et Qualifications",
+        "GALLERY": "Galerie",
         "DIARY": "Journal photo",
         "CONTACTS": "Contact"
     },
@@ -164,6 +165,7 @@
         "TD1": "Technicien de Randonnée – Niveau 1 (TD1)"
     },
     "SEO": {
+        "GALLERY": {"TITLE": "Galerie photos | Ski, randonnée et éducation en plein air – Catalina Fregonese", "DESCRIPTION": "Les photos de Catalina Fregonese au travail : monitrice de ski et accompagnatrice en moyenne montagne, sur la neige, les sentiers et avec des groupes."},
         "KEYWORDS": "monitrice de ski, cours de ski privés, cours de ski enfants, école de ski, accompagnatrice en moyenne montagne, guide de randonnée, randonnées guidées, trekking, éducation outdoor, colonies de vacances, ISIA, TD2, Wilderness First Responder, Andorre, Pyrénées, Alpes, Verbier, Annecy, Patagonie",
         "HOME": {
             "TITLE": "Catalina Fregonese | Monitrice de ski & Accompagnatrice en montagne",
@@ -273,6 +275,47 @@
         "EDU_EYEBROW": "Études",
         "BG_WORD": "Diplômes",
         "CERT_TEXT": "Chaque formation est un pas de plus vers la sécurité des personnes que j'accompagne."
+    },
+    "GALLERY": {
+        "TITLE": "Mon travail, vu de près",
+        "SUBTITLE": "Neige, sentiers et rencontres : quelques moments de mes saisons.",
+        "CLOSE": "Fermer",
+        "PREV": "Photo précédente",
+        "NEXT": "Photo suivante",
+        "FILTERS": {
+            "ALL": "Toutes",
+            "SNOW": "Neige",
+            "TEACHING": "Enseignement",
+            "TRAILS": "Sentiers"
+        },
+        "PHOTOS": {
+            "MAPS": "Carte et boussole : apprendre à s'orienter",
+            "BARILOCHE": "Lac et volcan, Bariloche",
+            "FRESH_SNOW": "Neige fraîche en forêt",
+            "GRAN_PARADISO": "Grand Paradis",
+            "LESSON": "En cercle dans l'herbe",
+            "ORDINO": "À ski à Ordino Arcalís",
+            "BACKPACKS": "En marche avec le sac à dos",
+            "RIDGE": "Marche sur la crête",
+            "SKI_TOURING": "Ski de randonnée en altitude",
+            "SUNSET": "Coucher de soleil en altitude",
+            "MAP_LAKE": "Lecture de la carte au bord du lac",
+            "LAKESIDE": "Le long de la rive du lac",
+            "FOREST": "En groupe dans la forêt enneigée",
+            "TENTS": "Campement en montagne",
+            "BINOCULARS": "Observer la nature aux jumelles",
+            "VAN": "Prêts à partir sur la neige",
+            "KIDS": "Petits randonneurs",
+            "GAME": "Apprendre en jouant",
+            "GROUP": "En groupe sur le sentier",
+            "PICNIC": "Pause goûter",
+            "SCREE": "Vers le lac",
+            "WOODS": "Sur le sentier en forêt",
+            "SLEEPING_BAG": "Nuit à la belle étoile",
+            "VALLEY": "Une vallée à explorer",
+            "LINE": "En file dans les alpages",
+            "ROAD": "Pas après pas"
+        }
     },
     "CONTACTS_PAGE": {
         "IMG_ALT": "Sentier de montagne en forêt",

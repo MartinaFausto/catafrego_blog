@@ -46,6 +46,7 @@
         "HOME": "Início",
         "WORK_EXPERIENCE": "Experiência profissional",
         "SKILLS": "Cursos e Qualificações",
+        "GALLERY": "Galeria",
         "DIARY": "Diário fotográfico",
         "CONTACTS": "Contactos"
     },
@@ -164,6 +165,7 @@
         "TD1": "Técnico de Caminhada – Nível 1 (TD1)"
     },
     "SEO": {
+        "GALLERY": {"TITLE": "Galeria de fotos | Esqui, trekking e educação outdoor – Catalina Fregonese", "DESCRIPTION": "Fotos de Catalina Fregonese em ação: instrutora de esqui e guia de média montanha na neve, nos trilhos e com crianças e grupos."},
         "KEYWORDS": "instrutora de esqui, aulas de esqui particulares, esqui para crianças, escola de esqui, guia de média montanha, guia de trekking, caminhadas guiadas, trilhas guiadas, educação outdoor, campos de férias, ISIA, TD2, Wilderness First Responder, Andorra, Pirenéus, Alpes, Porto, Patagónia",
         "HOME": {
             "TITLE": "Catalina Fregonese | Instrutora de Esqui e Guia de Média Montanha",
@@ -273,6 +275,47 @@
         "EDU_EYEBROW": "Estudos",
         "BG_WORD": "Qualificações",
         "CERT_TEXT": "Cada curso é mais um passo para a segurança de quem acompanho."
+    },
+    "GALLERY": {
+        "TITLE": "O meu trabalho, de perto",
+        "SUBTITLE": "Neve, trilhos e pessoas: alguns momentos das minhas temporadas.",
+        "CLOSE": "Fechar",
+        "PREV": "Foto anterior",
+        "NEXT": "Foto seguinte",
+        "FILTERS": {
+            "ALL": "Todas",
+            "SNOW": "Neve",
+            "TEACHING": "Ensino",
+            "TRAILS": "Trilhos"
+        },
+        "PHOTOS": {
+            "MAPS": "Mapa e bússola: aprender a orientar-se",
+            "BARILOCHE": "Lago e vulcão, Bariloche",
+            "FRESH_SNOW": "Neve fresca no bosque",
+            "GRAN_PARADISO": "Gran Paradiso",
+            "LESSON": "Em círculo na relva",
+            "ORDINO": "Nos esquis em Ordino Arcalís",
+            "BACKPACKS": "A caminho com a mochila",
+            "RIDGE": "A caminhar pela crista",
+            "SKI_TOURING": "Esqui de montanha em altitude",
+            "SUNSET": "Pôr do sol em altitude",
+            "MAP_LAKE": "Leitura do mapa junto ao lago",
+            "LAKESIDE": "Pela margem do lago",
+            "FOREST": "Em grupo no bosque nevado",
+            "TENTS": "Acampamento na montanha",
+            "BINOCULARS": "Observar a natureza com binóculos",
+            "VAN": "Prontos para partir na neve",
+            "KIDS": "Pequenos caminhantes",
+            "GAME": "Aprender a brincar",
+            "GROUP": "Em grupo no trilho",
+            "PICNIC": "Pausa para o lanche",
+            "SCREE": "Rumo ao lago",
+            "WOODS": "No trilho do bosque",
+            "SLEEPING_BAG": "Noite sob as estrelas",
+            "VALLEY": "Um vale por explorar",
+            "LINE": "Em fila entre as pastagens",
+            "ROAD": "Passo a passo"
+        }
     },
     "CONTACTS_PAGE": {
         "IMG_ALT": "Trilho de montanha entre bosques",

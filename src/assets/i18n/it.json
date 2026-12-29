@@ -46,6 +46,7 @@
         "HOME": "Home",
         "WORK_EXPERIENCE": "Esperienze lavorative",
         "SKILLS": "Corsi e Qualifiche",
+        "GALLERY": "Galleria",
         "DIARY": "Foto diario",
         "CONTACTS": "Contatti"
     },
@@ -164,6 +165,7 @@
         "TD1": "Tecnico di Escursionismo – Livello 1 (TD1)"
     },
     "SEO": {
+        "GALLERY": {"TITLE": "Galleria foto | Sci, trekking e outdoor education – Catalina Fregonese", "DESCRIPTION": "Le foto di Catalina Fregonese al lavoro: istruttrice di sci e accompagnatore di media montagna tra neve, sentieri e attività con bambini e gruppi."},
         "KEYWORDS": "maestra di sci, istruttrice di sci, lezioni di sci private, sci per bambini, scuola sci, guida di media montagna, accompagnatore di media montagna, guida escursionistica, trekking guidati, escursioni in montagna, outdoor education, campi estivi, ISIA, TD2, Wilderness First Responder, Andorra, Pirenei, Alpi, Verbier, Patagonia",
         "HOME": {
             "TITLE": "Catalina Fregonese | Istruttrice di Sci & Accompagnatore di Media Montagna",
@@ -273,6 +275,47 @@
         "EDU_EYEBROW": "Studi",
         "BG_WORD": "Qualifiche",
         "CERT_TEXT": "Ogni corso è un passo in più verso la sicurezza di chi accompagno."
+    },
+    "GALLERY": {
+        "TITLE": "Il mio lavoro, visto da vicino",
+        "SUBTITLE": "Neve, sentieri e persone: qualche momento delle mie stagioni.",
+        "CLOSE": "Chiudi",
+        "PREV": "Foto precedente",
+        "NEXT": "Foto successiva",
+        "FILTERS": {
+            "ALL": "Tutte",
+            "SNOW": "Neve",
+            "TEACHING": "Insegnamento",
+            "TRAILS": "Sentieri"
+        },
+        "PHOTOS": {
+            "MAPS": "Bussola e cartina: si impara a orientarsi",
+            "BARILOCHE": "Lago e vulcano, Bariloche",
+            "FRESH_SNOW": "Neve fresca nel bosco",
+            "GRAN_PARADISO": "Gran Paradiso",
+            "LESSON": "In cerchio sul prato",
+            "ORDINO": "Sugli sci a Ordino Arcalís",
+            "BACKPACKS": "In cammino con lo zaino",
+            "RIDGE": "Camminando in cresta",
+            "SKI_TOURING": "Scialpinismo in alta quota",
+            "SUNSET": "Tramonto in quota",
+            "MAP_LAKE": "Lettura della cartina in riva al lago",
+            "LAKESIDE": "Lungo la riva del lago",
+            "FOREST": "In gruppo nel bosco innevato",
+            "TENTS": "Campo tendato in montagna",
+            "BINOCULARS": "Osservare la natura con il binocolo",
+            "VAN": "Pronti a partire sulla neve",
+            "KIDS": "Piccoli camminatori",
+            "GAME": "Imparare giocando",
+            "GROUP": "In gruppo sul sentiero",
+            "PICNIC": "Pausa merenda",
+            "SCREE": "Verso il lago",
+            "WOODS": "Sul sentiero nel bosco",
+            "SLEEPING_BAG": "Notte sotto le stelle",
+            "VALLEY": "Una valle da esplorare",
+            "LINE": "In fila tra i pascoli",
+            "ROAD": "Passo dopo passo"
+        }
     },
     "CONTACTS_PAGE": {
         "IMG_ALT": "Sentiero di montagna tra i boschi",

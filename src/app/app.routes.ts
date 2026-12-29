@@ -1,18 +1,19 @@
 import { Routes } from '@angular/router';
 import { Home } from './pages/home/home';
-import { WorkExperience } from './pages/work-experience/work-experience';
-import { Contacts } from './pages/contacts/contacts';
-import { Skills } from './pages/skills/skills';
-import { PhotoDiary } from './pages/photo-diary/photo-diary';
 
 export const ROUTES = {
   HOME: '',
   WORK_EXPERIENCE: 'work-experiences',
   CONTACTS: 'contacts',
   SKILLS: 'skills',
+  GALLERY: 'gallery',
   DIARY: 'photo-diary'
 } as const;
 
+/**
+ * La home è nel file principale, le altre pagine si scaricano a parte: il primo
+ * caricamento è più leggero e il resto arriva in sottofondo (vedi app.config.ts).
+ */
 export const routes: Routes = [
     {
         path: ROUTES.HOME,
@@ -20,19 +21,23 @@ export const routes: Routes = [
     },
     {
         path: ROUTES.WORK_EXPERIENCE,
-        component: WorkExperience
+        loadComponent: () => import('./pages/work-experience/work-experience').then(m => m.WorkExperience)
     },
     {
         path: ROUTES.SKILLS,
-        component: Skills
+        loadComponent: () => import('./pages/skills/skills').then(m => m.Skills)
+    },
+    {
+        path: ROUTES.GALLERY,
+        loadComponent: () => import('./pages/gallery/gallery').then(m => m.Gallery)
     },
     {
         path: ROUTES.DIARY,
-        component: PhotoDiary
+        loadComponent: () => import('./pages/photo-diary/photo-diary').then(m => m.PhotoDiary)
     },
     {
         path: ROUTES.CONTACTS,
-        component: Contacts
+        loadComponent: () => import('./pages/contacts/contacts').then(m => m.Contacts)
     },
     {
         path: '**',

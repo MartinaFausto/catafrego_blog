@@ -1,0 +1,67 @@
+<app-page-hero
+    heading="GALLERY.TITLE"
+    subtitle="GALLERY.SUBTITLE"
+    ridgeColor="#F6F2EA">
+</app-page-hero>
+
+<section class="topo-bg pt-10 pb-24 md:pb-32">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+
+        <!-- Filtri -->
+        <div class="filters" appReveal="up">
+            @for (name of filters; track name) {
+                <button type="button" class="filter" [class.is-active]="filter() === name"
+                        [attr.aria-pressed]="filter() === name" (click)="filter.set(name)">
+                    {{ 'GALLERY.FILTERS.' + name | translate }}
+                </button>
+            }
+        </div>
+
+        <!-- Mosaico -->
+        <ul class="mosaic">
+            @for (photo of visible(); track photo.key; let i = $index) {
+                <li [class]="'tile is-' + photo.shape">
+                    <button type="button" class="photo" (click)="open(photo)">
+                        <!-- Le prime foto si caricano subito, le altre solo quando ci si arriva.
+                             "src" resta per ultimo: così il browser scarica una sola misura. -->
+                        <img [attr.loading]="i < 4 ? 'eager' : 'lazy'"
+                             [attr.fetchpriority]="i < 2 ? 'high' : null"
+                             [attr.sizes]="photo.shape === 'big' || photo.shape === 'wide' ? '(min-width: 1024px) 560px, 60vw' : '(min-width: 1024px) 270px, 40vw'"
+                             [attr.srcset]="'assets/gallery/' + photo.file + '-480.webp 480w, assets/gallery/' + photo.file + '-720.webp 720w, assets/gallery/' + photo.file + '-960.webp 960w'"
+                             [src]="'assets/gallery/' + photo.file + '-480.webp'"
+                             decoding="async"
+                             [style.object-position]="photo.position"
+                             [alt]="'GALLERY.PHOTOS.' + photo.key | translate">
+                        <span class="caption">{{ 'GALLERY.PHOTOS.' + photo.key | translate }}</span>
+                    </button>
+                </li>
+            }
+        </ul>
+    </div>
+</section>
+
+<!-- Foto a tutto schermo: compare subito la miniatura, poi la versione grande -->
+<dialog #viewer class="viewer" [attr.aria-label]="'GALLERY.TITLE' | translate"
+        (close)="onClosed()" (click)="onBackdrop($event)"
+        (keydown.arrowleft)="move(-1)" (keydown.arrowright)="move(1)"
+        (touchstart)="onTouchStart($event)" (touchend)="onTouchEnd($event)">
+    @if (opened() && current(); as photo) {
+        <figure>
+            <img [src]="shownSrc()" (load)="onShown($event)"
+                 [style.width]="'min(100vw - 2rem, 78rem, (100dvh - 6rem) * ' + ratio() + ')'" [alt]="'GALLERY.PHOTOS.' + photo.key | translate">
+            <figcaption>
+                <span>{{ 'GALLERY.PHOTOS.' + photo.key | translate }}</span>
+                <span class="opacity-60">{{ counter() }}</span>
+            </figcaption>
+        </figure>
+        <button type="button" class="viewer-btn is-prev" (click)="move(-1)" [attr.aria-label]="'GALLERY.PREV' | translate">
+            <i class="pi pi-chevron-left"></i>
+        </button>
+        <button type="button" class="viewer-btn is-next" (click)="move(1)" [attr.aria-label]="'GALLERY.NEXT' | translate">
+            <i class="pi pi-chevron-right"></i>
+        </button>
+        <button type="button" class="viewer-btn is-close" (click)="close()" [attr.aria-label]="'GALLERY.CLOSE' | translate">
+            <i class="pi pi-times"></i>
+        </button>
+    }
+</dialog>

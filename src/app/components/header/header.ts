@@ -49,6 +49,10 @@ export class Header {
       route: '/'+ROUTES.SKILLS
     },
     {
+      label: 'GALLERY',
+      route: '/'+ROUTES.GALLERY
+    },
+    {
       label: 'CONTACTS',
       route: '/'+ROUTES.CONTACTS
     }

@@ -46,6 +46,7 @@
         "HOME": "Home",
         "WORK_EXPERIENCE": "Work experience",
         "SKILLS": "Courses and Qualifications",
+        "GALLERY": "Gallery",
         "DIARY": "Photo diary",
         "CONTACTS": "Contacts"
     },
@@ -164,6 +165,7 @@
         "TD1": "Trekking Technician – Level 1 (TD1)"
     },
     "SEO": {
+        "GALLERY": {"TITLE": "Photo gallery | Skiing, hiking and outdoor education – Catalina Fregonese", "DESCRIPTION": "Photos of Catalina Fregonese at work: ski instructor and mountain leader on snow, on the trails and outdoors with children and groups."},
         "KEYWORDS": "ski instructor, private ski lessons, ski lessons for kids, ski school, mountain guide, mountain leader, hiking guide, guided hikes, guided treks, outdoor education, summer camps, ISIA, TD2, Wilderness First Responder, Andorra, Pyrenees, Alps, Verbier, Patagonia",
         "HOME": {
             "TITLE": "Catalina Fregonese | Ski Instructor & Mountain Leader",
@@ -273,6 +275,47 @@
         "EDU_EYEBROW": "Education",
         "BG_WORD": "Qualified",
         "CERT_TEXT": "Every course is one more step towards the safety of the people I lead."
+    },
+    "GALLERY": {
+        "TITLE": "My work, up close",
+        "SUBTITLE": "Snow, trails and people: a few moments from my seasons.",
+        "CLOSE": "Close",
+        "PREV": "Previous photo",
+        "NEXT": "Next photo",
+        "FILTERS": {
+            "ALL": "All",
+            "SNOW": "Snow",
+            "TEACHING": "Teaching",
+            "TRAILS": "Trails"
+        },
+        "PHOTOS": {
+            "MAPS": "Map and compass: learning to navigate",
+            "BARILOCHE": "Lake and volcano, Bariloche",
+            "FRESH_SNOW": "Fresh snow in the woods",
+            "GRAN_PARADISO": "Gran Paradiso",
+            "LESSON": "In a circle on the grass",
+            "ORDINO": "On skis at Ordino Arcalís",
+            "BACKPACKS": "Hiking with a backpack",
+            "RIDGE": "Walking along the ridge",
+            "SKI_TOURING": "Ski touring at altitude",
+            "SUNSET": "Sunset up high",
+            "MAP_LAKE": "Reading the map by the lake",
+            "LAKESIDE": "Along the lakeshore",
+            "FOREST": "Together in the snowy forest",
+            "TENTS": "Tent camp in the mountains",
+            "BINOCULARS": "Watching nature through binoculars",
+            "VAN": "Ready to set off on the snow",
+            "KIDS": "Little hikers",
+            "GAME": "Learning through play",
+            "GROUP": "Together on the trail",
+            "PICNIC": "Snack break",
+            "SCREE": "Down to the lake",
+            "WOODS": "On the woodland trail",
+            "SLEEPING_BAG": "A night under the stars",
+            "VALLEY": "A valley to explore",
+            "LINE": "In line across the pastures",
+            "ROAD": "Step by step"
+        }
     },
     "CONTACTS_PAGE": {
         "IMG_ALT": "Mountain trail through the woods",
