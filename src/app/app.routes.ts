@@ -6,8 +6,7 @@ export const ROUTES = {
   WORK_EXPERIENCE: 'work-experiences',
   CONTACTS: 'contacts',
   SKILLS: 'skills',
-  GALLERY: 'gallery',
-  DIARY: 'photo-diary'
+  GALLERY: 'gallery'
 } as const;
 
 /**
@@ -30,10 +29,6 @@ export const routes: Routes = [
     {
         path: ROUTES.GALLERY,
         loadComponent: () => import('./pages/gallery/gallery').then(m => m.Gallery)
-    },
-    {
-        path: ROUTES.DIARY,
-        loadComponent: () => import('./pages/photo-diary/photo-diary').then(m => m.PhotoDiary)
     },
     {
         path: ROUTES.CONTACTS,
